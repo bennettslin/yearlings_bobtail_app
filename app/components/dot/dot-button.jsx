@@ -105,8 +105,7 @@ class DotButtonView extends Component {
 
         return (
             <div className={classnames(
-                'dot-container',
-                { 'access-highlighted': accessHighlighted }
+                'dot-container'
             )}>
                 {inDotsSection &&
                     <a
@@ -117,22 +116,29 @@ class DotButtonView extends Component {
                             'anchor-block',
                             'text-anchor-block',
                             'in-dots-section',
-                            { 'selected': isInteractivated }
+                            { 'selected': isInteractivated,
+                              'access-highlighted': accessHighlighted }
                         )}>
                             <span className="underline-bar"></span>
                             <span className="text-span">{dotKey}</span>
                         </span>
                     </a>
                 }
-                <Button
-                    buttonClass="dot"
-                    buttonName={dotKeys ? 'dot-stanza' : undefined}
-                    iconClass={dotKey || dotKeys}
-                    isEnabled={inDotsSection || !isSelected}
-                    isDeselected={inDotsSection ? !isSelected : undefined}
-                    extraChild={dotDescription}
-                    handleClick={handleClick}
-                />
+                <div className={classnames(
+                    'anchor-block',
+                    'dot-anchor-block',
+                    { 'access-highlighted': accessHighlighted }
+                )}>
+                    <Button
+                        buttonClass="dot"
+                        buttonName={dotKeys ? 'dot-stanza' : undefined}
+                        iconClass={dotKey || dotKeys}
+                        isEnabled={inDotsSection || !isSelected}
+                        isDeselected={inDotsSection ? !isSelected : undefined}
+                        extraChild={dotDescription}
+                        handleClick={handleClick}
+                    />
+                </div>
             </div>
         )
     }
