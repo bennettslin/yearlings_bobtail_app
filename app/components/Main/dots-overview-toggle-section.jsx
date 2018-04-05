@@ -3,7 +3,7 @@
 import React from 'react'
 import PropTypes from 'prop-types'
 import DotsToggle from '../dots/dots-toggle'
-import OverviewToggle from '../Overview/overview-toggle'
+import OverviewToggle from '../Overview/OverviewToggle'
 import ScoresTipsSection from './ScoresTipsSection'
 
 const dotsOverviewToggleSectionPropTypes = {
@@ -20,7 +20,7 @@ DotsOverviewToggleSection = ({
     scoresTipsSectionHandlers
 
 }) => (
-    <div className="section dots-overview-toggle-section">
+    <div className="section DotsOverviewToggleSection">
         <OverviewToggle
             handleOverviewToggle={handleOverviewToggle}
         />

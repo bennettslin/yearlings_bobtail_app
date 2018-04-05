@@ -22,9 +22,9 @@
 }
 
 // Toggle container.
-.dots-overview-toggle-section {
+.DotsOverviewToggleSection {
     position: relative;
-    width: @overview-toggle-width;
+    width: @OverviewToggle-width;
 
     transition: opacity @toggle-animation-duration,
                 margin-left @toggle-animation-duration;
@@ -34,14 +34,14 @@
 
     .laptop-width
     & {
-        width: @overview-toggle-laptop-width;
+        width: @OverviewToggle-laptop-width;
     }
 
     // In mobile, also hidden to left when lyric expanded.
     .is-mobile.lyric-expanded
     & {
         opacity: 0;
-        margin-left: -@overview-toggle-tablet-width;
+        margin-left: -@OverviewToggle-tablet-width;
     }
 }
 
@@ -50,21 +50,21 @@
 .annotation-shown.nav-expanded,
 .dots-section-shown,
 .tips-shown {
-    .dots-overview-toggle-section {
+    .DotsOverviewToggleSection {
         opacity: 0;
-        margin-left: -@overview-toggle-width;
+        margin-left: -@OverviewToggle-width;
     }
 }
 
-.dots-overview-toggle-section,
+.DotsOverviewToggleSection,
 .carousel-toggle-button-block {
     .is-mobile
     & {
-        width: @overview-toggle-tablet-width;
+        width: @OverviewToggle-tablet-width;
     }
 }
 
-.dots-overview-toggle-section,
+.DotsOverviewToggleSection,
 .dots-toggle-button-container {
     display: flex;
     flex-direction: column;
@@ -75,18 +75,18 @@
     }
 }
 
-.overview-toggle-button-container {
+.OverviewToggle-button-container {
     position: relative;
 
     width: 100%;
-    height: @overview-toggle-height;
+    height: @OverviewToggle-height;
 
     // Ensure toggle button is above its popup container and the carousel.
     z-index: @centre-field-element-z-index;
 
     .laptop-width
     & {
-        height: @overview-toggle-laptop-height;
+        height: @OverviewToggle-laptop-height;
     }
 }
 
@@ -96,7 +96,7 @@
     opacity: 0;
     margin-left: -@dots-subfield-margin;
     margin-top: @dots-subfield-margin / 2;
-    z-index: @dots-overview-section-z-index;
+    z-index: @dots-Overview-z-index;
 
     // TODO: Ideal for dots section to fade to halfway left, then move all the way out to prevent user interaction.
     transition: opacity @animation-default,
