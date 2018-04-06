@@ -5,7 +5,7 @@
 
 import React from 'react'
 import PropTypes from 'prop-types'
-import MenuField from './menu-field'
+import MenuField from './MenuField'
 import Nav from '../nav/Nav'
 import AnnotationPopup from '../Popups/AnnotationPopup'
 import AudioBanner from '../Audio/AudioBanner'
@@ -54,7 +54,7 @@ MainColumn = ({
     menuFieldHandlers
 
 }) => (
-    <div className="column main-column">
+    <div className="column MainColumn">
         <MenuField {...menuFieldHandlers} />
         <div className="field centre-field">
 
