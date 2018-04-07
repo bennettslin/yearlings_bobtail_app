@@ -38,7 +38,7 @@ LyricToggleEar = ({
         <div className={cx(
             'lyric-button-block',
             'ear-button-block',
-            'access-keys-shown'
+            'access-keysShown'
         )}>
             <Button
                 isLarge={true}
