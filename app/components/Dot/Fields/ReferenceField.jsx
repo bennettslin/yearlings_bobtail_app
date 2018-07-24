@@ -1,0 +1,25 @@
+import React from 'react'
+import PropTypes from 'prop-types'
+
+const ReferenceField = ({
+
+    className
+
+}) => (
+    <circle
+        {...{
+            className,
+            cx: 50,
+            cy: 50,
+            r: 50
+        }}
+    />
+)
+
+const propTypes = {
+    className: PropTypes.string
+}
+
+ReferenceField.propTypes = propTypes
+
+export default ReferenceField

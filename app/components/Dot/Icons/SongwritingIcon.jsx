@@ -1,15 +1,25 @@
 import React from 'react'
+import PropTypes from 'prop-types'
 
-const SongwritingIcon = () => (
+const SongwritingIcon = ({
+
+    className
+
+}) => (
     <circle
         {...{
+            className,
             cx: 50,
             cy: 50,
-            r: 25,
-            fill: '#444',
-            stroke: 'red'
+            r: 25
         }}
     />
 )
+
+const propTypes = {
+    className: PropTypes.string
+}
+
+SongwritingIcon.propTypes = propTypes
 
 export default SongwritingIcon
