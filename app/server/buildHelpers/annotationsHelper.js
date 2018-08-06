@@ -7,7 +7,7 @@ import { getAnnotationObject } from '../../helpers/dataHelper'
 import {
     WORMHOLE,
     REFERENCE
-} from '../../constants/dots'
+} from 'constants/dots'
 
 import {
     LYRIC,
@@ -20,7 +20,7 @@ import {
     SOURCE_WORMHOLE_INDEX,
     IS_VERSE_BEGINNING_SPAN,
     IS_VERSE_ENDING_SPAN
-} from '../../constants/lyrics'
+} from 'constants/lyrics'
 
 /***********
  * INITIAL *
