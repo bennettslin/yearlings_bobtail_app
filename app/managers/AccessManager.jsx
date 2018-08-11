@@ -12,6 +12,7 @@ class AccessManager extends Component {
     static propTypes = {
         // Through Redux.
         selectedAccessIndex: PropTypes.number.isRequired,
+        selectAccessIndex: PropTypes.func.isRequired,
 
         // From parent.
         setRef: PropTypes.func.isRequired
