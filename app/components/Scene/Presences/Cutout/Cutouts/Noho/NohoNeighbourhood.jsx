@@ -9,7 +9,7 @@ const propTypes = {
     className: PropTypes.any
 }
 
-const NorthHollywoodNeighbourhood = ({
+const NohoNeighbourhood = ({
 
     className,
 
@@ -18,7 +18,7 @@ const NorthHollywoodNeighbourhood = ({
     return (
         <Svg
             className={cx(
-                'NorthHollywoodNeighbourhood',
+                'NohoNeighbourhood',
                 className
             )}
         >
@@ -35,13 +35,13 @@ const NorthHollywoodNeighbourhood = ({
                 {...other}
             >
                 {cx(
-                    'NorthHollywoodNeighbourhood'
+                    'NohoNeighbourhood'
                 )}
             </text>
         </Svg>
     )
 }
 
-NorthHollywoodNeighbourhood.propTypes = propTypes;
+NohoNeighbourhood.propTypes = propTypes;
 
-export default NorthHollywoodNeighbourhood
+export default NohoNeighbourhood
