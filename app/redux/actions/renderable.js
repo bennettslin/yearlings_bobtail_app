@@ -1,18 +1,18 @@
 // Actions for renderable state.
 import { is } from './actionsHelper'
 
-import { RENDERABLE_STORE } from 'constants/state'
-import { RENDERABLE_DEFAULTS } from '../defaultConstants'
+import { RENDERED_STORE } from 'constants/state'
+import { RENDERED_DEFAULTS } from '../defaultConstants'
 
-export const updateRenderableStore = ({
+export const updateRenderedStore = ({
     renderableSongIndex,
     renderableAnnotationIndex,
     renderableVerseIndex,
     renderableSceneIndex
 
-} = RENDERABLE_DEFAULTS) => ({
+} = RENDERED_DEFAULTS) => ({
 
-    type: RENDERABLE_STORE,
+    type: RENDERED_STORE,
     payload: {
         ...is(renderableSongIndex) && { renderableSongIndex },
         ...is(renderableAnnotationIndex) && { renderableAnnotationIndex },
