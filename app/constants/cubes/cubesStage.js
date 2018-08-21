@@ -15,7 +15,7 @@ import {
 
 const
 
-    DEFAULT_STAGE_CUBES = {
+    DEFAULT_STAGE = {
         ceiling: {
             zIndices: [
                 [k]
@@ -34,7 +34,7 @@ const
         }
     },
 
-    LOGUE_CUBES = {
+    LOGUE = {
         floor: {
             zIndices: [
                 [0],
@@ -54,8 +54,8 @@ const
     },
 
 CUBES_STAGE = {
-    [DEFAULT_STAGE_KEY]: DEFAULT_STAGE_CUBES,
-    [LOGUE_KEY]: LOGUE_CUBES
+    [DEFAULT_STAGE_KEY]: DEFAULT_STAGE,
+    [LOGUE_KEY]: LOGUE
 }
 
 export {

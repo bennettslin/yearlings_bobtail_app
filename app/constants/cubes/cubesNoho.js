@@ -21,7 +21,7 @@ import {
 
 const
 
-    NOHO_HOUSES_CUBES = {
+    NOHO_HOUSES = {
         floor: {
             zIndices: [
                 [1],
@@ -42,7 +42,7 @@ const
         }
     },
 
-    NOHO_SCHOOL_CUBES = {
+    NOHO_SCHOOL = {
         floor: {
             zIndices: [
                 [1],
@@ -63,7 +63,7 @@ const
         }
     },
 
-    NOHO_BATHROOM_CUBES = {
+    NOHO_BATHROOM = {
         // Indoor wall is 7.5'. Raised bathtub.
         ceiling: {
             zIndices: [
@@ -89,9 +89,9 @@ const
     },
 
     CUBES_NOHO = {
-        [NOHO_NEIGHBOURHOOD_KEY]: NOHO_HOUSES_CUBES,
-        [NOHO_SCHOOL_KEY]: NOHO_SCHOOL_CUBES,
-        [NOHO_BATHROOM_KEY]: NOHO_BATHROOM_CUBES
+        [NOHO_NEIGHBOURHOOD_KEY]: NOHO_HOUSES,
+        [NOHO_SCHOOL_KEY]: NOHO_SCHOOL,
+        [NOHO_BATHROOM_KEY]: NOHO_BATHROOM
     }
 
 export {
