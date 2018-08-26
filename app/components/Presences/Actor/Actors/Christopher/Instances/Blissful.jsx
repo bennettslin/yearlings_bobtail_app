@@ -9,7 +9,7 @@ const propTypes = {
     className: PropTypes.any
 }
 
-const Reassuring = ({
+const Blissful = ({
 
     className,
 
@@ -19,7 +19,7 @@ const Reassuring = ({
         <Svg
             className={cx(
                 className,
-                'Reassuring'
+                'Blissful'
             )}
         >
             <rect
@@ -35,13 +35,13 @@ const Reassuring = ({
                 {...other}
             >
                 {cx(
-                    'Reassuring'
+                    'Blissful'
                 )}
             </text>
         </Svg>
     )
 }
 
-Reassuring.propTypes = propTypes;
+Blissful.propTypes = propTypes;
 
-export default Reassuring
+export default Blissful
