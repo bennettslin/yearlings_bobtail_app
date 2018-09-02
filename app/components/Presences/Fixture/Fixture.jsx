@@ -3,11 +3,11 @@ import PropTypes from 'prop-types'
 import cx from 'classnames'
 
 import { FIXTURES_NOHO_SCHOOL } from './Fixtures/NohoSchool/nohoSchool'
-import { FIXTURES_NOHO_BATHROOM } from './Fixtures/NohoBathroom/nohoBathroom'
+import { FIXTURES_FAMILY_BATHROOM } from './Fixtures/FamilyBathroom/familyBathroom'
 
 const FIXTURES_MAP = {
     ...FIXTURES_NOHO_SCHOOL,
-    ...FIXTURES_NOHO_BATHROOM,
+    ...FIXTURES_FAMILY_BATHROOM,
 },
 DEFAULT_COMPONENT = () => (null)
 
