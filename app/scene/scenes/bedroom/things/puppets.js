@@ -46,7 +46,7 @@ const ARRANGEMENTS_MAP = {
             xWidth: 4,
             zHeight: 1
         }
-    },
+    }
 }
 
 export default ARRANGEMENTS_MAP
