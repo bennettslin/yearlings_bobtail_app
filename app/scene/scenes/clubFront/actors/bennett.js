@@ -1,6 +1,5 @@
 import {
-    DISTRACTED,
-    SHOW_ANNOYED
+    DISTRACTED
 } from 'scene/instanceKeys/bennett'
 
 import {
@@ -17,14 +16,6 @@ const ARRANGEMENTS_MAP = {
         }
     },
     [GREETING]: {
-        yIndex: -1,
-        arrangement: {
-            xFloat: 0,
-            xWidth: 0,
-            zHeight: 0
-        }
-    },
-    [SHOW_ANNOYED]: {
         yIndex: -1,
         arrangement: {
             xFloat: 0,
