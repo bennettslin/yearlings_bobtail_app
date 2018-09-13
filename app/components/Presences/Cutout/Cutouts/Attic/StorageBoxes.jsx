@@ -9,7 +9,7 @@ const propTypes = {
     className: PropTypes.any
 }
 
-const BennettOdinRickshaw = ({
+const StorageBoxes = ({
 
     className,
 
@@ -18,7 +18,7 @@ const BennettOdinRickshaw = ({
     return (
         <Svg
             className={cx(
-                'BennettOdinRickshaw',
+                'StorageBoxes',
                 className
             )}
         >
@@ -35,13 +35,13 @@ const BennettOdinRickshaw = ({
                 {...other}
             >
                 {cx(
-                    'BennettOdinRickshaw'
+                    'StorageBoxes'
                 )}
             </text>
         </Svg>
     )
 }
 
-BennettOdinRickshaw.propTypes = propTypes;
+StorageBoxes.propTypes = propTypes;
 
-export default BennettOdinRickshaw
+export default StorageBoxes
