@@ -9,7 +9,7 @@ const propTypes = {
     className: PropTypes.any
 }
 
-const TaiwanMountsBackdrop = ({
+const TaiwanMountainsBackdrop = ({
 
     className,
 
@@ -18,7 +18,7 @@ const TaiwanMountsBackdrop = ({
     return (
         <Svg
             className={cx(
-                'TaiwanMountsBackdrop',
+                'TaiwanMountainsBackdrop',
                 className
             )}
         >
@@ -35,13 +35,13 @@ const TaiwanMountsBackdrop = ({
                 {...other}
             >
                 {cx(
-                    'TaiwanMountsBackdrop'
+                    'TaiwanMountainsBackdrop'
                 )}
             </text>
         </Svg>
     )
 }
 
-TaiwanMountsBackdrop.propTypes = propTypes;
+TaiwanMountainsBackdrop.propTypes = propTypes;
 
-export default TaiwanMountsBackdrop
+export default TaiwanMountainsBackdrop
