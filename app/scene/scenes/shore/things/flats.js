@@ -1,9 +1,9 @@
 import {
-    SHORE_BACK
+    SHORE_CARNIVAL
 } from '../../../flatKeys'
 
 const ARRANGEMENTS_MAP = {
-    [SHORE_BACK]: {
+    [SHORE_CARNIVAL]: {
         yIndex: 1,
         arrangement: {
             xFloat: 2,
