@@ -4,7 +4,7 @@ import cx from 'classnames'
 
 import CaressingReflection from './Instances/CaressingReflection'
 
-import { CARESSING_REFLECTION } from 'scene/instanceKeys/khari'
+import { CARESSING_REFLECTION } from '../../../../../scene/instanceKeys/khari'
 
 const INSTANCES_MAP = {
     [CARESSING_REFLECTION]: CaressingReflection
