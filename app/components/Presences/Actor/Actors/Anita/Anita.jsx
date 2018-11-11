@@ -6,7 +6,6 @@ import Exasperated from './Instances/Exasperated'
 import Concerned from './Instances/Concerned'
 import Cheering from './Instances/Cheering'
 import YoungChild from './Instances/YoungChild'
-import Epilogue from './Instances/Epilogue'
 
 import {
     EXASPERATED,
@@ -15,16 +14,14 @@ import {
 } from '../../../../../scene/instanceKeys/anita'
 
 import {
-    YOUNG_CHILD,
-    EPILOGUE
+    YOUNG_CHILD
 } from '../../../../../scene/instanceKeys/songs'
 
 const INSTANCES_MAP = {
     [EXASPERATED]: Exasperated,
     [CONCERNED]: Concerned,
     [CHEERING]: Cheering,
-    [YOUNG_CHILD]: YoungChild,
-    [EPILOGUE]: Epilogue
+    [YOUNG_CHILD]: YoungChild
 }
 
 const propTypes = {
