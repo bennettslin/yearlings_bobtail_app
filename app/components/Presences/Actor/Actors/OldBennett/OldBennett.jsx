@@ -3,16 +3,13 @@ import PropTypes from 'prop-types'
 import cx from 'classnames'
 
 import Prologue from './Instances/Prologue'
-import Epilogue from './Instances/Epilogue'
 
 import {
-    PROLOGUE,
-    EPILOGUE
+    PROLOGUE
 } from '../../../../../scene/instanceKeys/songs'
 
 const INSTANCES_MAP = {
-    [PROLOGUE]: Prologue,
-    [EPILOGUE]: Epilogue
+    [PROLOGUE]: Prologue
 }
 
 const propTypes = {

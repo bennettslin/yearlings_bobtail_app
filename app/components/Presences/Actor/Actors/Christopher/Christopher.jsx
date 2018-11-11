@@ -7,7 +7,6 @@ import Sobbing from './Instances/Sobbing'
 import Reassuring from './Instances/Reassuring'
 import Blissful from './Instances/Blissful'
 import Staring from './Instances/Staring'
-import Epilogue from './Instances/Epilogue'
 
 import {
     TANTRUM,
@@ -17,15 +16,12 @@ import {
     STARING
 } from '../../../../../scene/instanceKeys/christopher'
 
-import { EPILOGUE } from '../../../../../scene/instanceKeys/songs'
-
 const INSTANCES_MAP = {
     [TANTRUM]: Tantrum,
     [SOBBING]: Sobbing,
     [REASSURING]: Reassuring,
     [BLISSFUL]: Blissful,
-    [STARING]: Staring,
-    [EPILOGUE]: Epilogue
+    [STARING]: Staring
 }
 
 const propTypes = {
