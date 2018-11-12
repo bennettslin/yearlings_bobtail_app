@@ -1,5 +1,4 @@
 import {
-    DRUNK_CELIBATE,
     WAKENED_FEARFUL,
     SEEKING_PROTECTION
 } from '../../../instanceKeys/bennett'
@@ -10,14 +9,6 @@ import {
 
 const ARRANGEMENTS_MAP = {
     [EATING]: {
-        yIndex: 5,
-        arrangement: {
-            xFloat: 5.5,
-            xWidth: 1,
-            zHeight: 5
-        }
-    },
-    [DRUNK_CELIBATE]: {
         yIndex: 5,
         arrangement: {
             xFloat: 5.5,
