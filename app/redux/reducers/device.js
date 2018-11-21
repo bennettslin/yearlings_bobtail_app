@@ -2,7 +2,7 @@
 import { DEVICE_STORE } from 'constants/state'
 import { DEVICE_DEFAULTS } from '../defaultStates'
 
-export const DeviceStoreReducer = (
+export default (
     state = DEVICE_DEFAULTS,
     action
 ) => {
