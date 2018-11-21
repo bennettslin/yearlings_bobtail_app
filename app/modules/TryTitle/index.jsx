@@ -21,10 +21,10 @@ class TryTitle extends Component {
         this.props.getTryToggleTitle(this.tryToggleTitle)
     }
 
-    tryToggleTitle(
+    tryToggleTitle = (
         // Just toggle unless parent specifies value.
         isTitleShown = !this.props.isTitleShown
-    ) {
+    ) => {
         // Turning on or off is always successful.
         this.props.updateToggleStore({
             isTitleShown
