@@ -1,5 +1,5 @@
 // Reducers for song and player state.
-import { SONG_STORE } from 'constants/state'
+import { SONG_STORE } from '../storeKeys'
 import { SONG_DEFAULTS } from '../defaultStates'
 
 export default (
