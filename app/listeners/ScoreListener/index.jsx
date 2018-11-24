@@ -11,7 +11,6 @@ class ScoreListener extends PureComponent {
     static propTypes = {
         // Through Redux.
         isScoreShowable: PropTypes.bool.isRequired,
-        isScoreShown: PropTypes.bool.isRequired,
         isSelectedLogue: PropTypes.bool.isRequired,
         updateToggleStore: PropTypes.func.isRequired
     }
@@ -33,7 +32,7 @@ class ScoreListener extends PureComponent {
 
         if (
             (isSelectedLogue && !wasSelectedLogue) ||
-            !isScoreShowable && wasScoreShowable
+            (!isScoreShowable && wasScoreShowable)
         ) {
             this.props.updateToggleStore({ isScoreShown: false })
         }
@@ -46,11 +45,9 @@ class ScoreListener extends PureComponent {
 
 const mapStateToProps = ({
     responsiveStore: { isScoreShowable },
-    toggleStore: { isScoreShown },
     songStore: { isSelectedLogue }
 }) => ({
     isScoreShowable,
-    isScoreShown,
     isSelectedLogue
 })
 
