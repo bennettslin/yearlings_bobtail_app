@@ -14,6 +14,7 @@ class OverviewListener extends PureComponent {
 
     static propTypes = {
         // Through Redux.
+        isSelectedLogue: PropTypes.bool.isRequired,
         selectedSongIndex: PropTypes.number.isRequired,
         selectedOverviewOption: PropTypes.string.isRequired,
         updateSessionStore: PropTypes.func.isRequired
@@ -25,11 +26,22 @@ class OverviewListener extends PureComponent {
             { selectedSongIndex: prevSongIndex } = prevProps
 
         if (selectedSongIndex !== prevSongIndex) {
-            const { selectedOverviewOption } = this.props
+            const {
+                isSelectedLogue,
+                selectedOverviewOption
+            } = this.props
 
-            // If just hidden, show overview for new song.
-            if (selectedOverviewOption === HIDDEN) {
-                this.props.updateSessionStore({ selectedOverviewOption: SHOWN })
+            // If just hidden, show overview when now in new song.
+            if (!isSelectedLogue && selectedOverviewOption === HIDDEN) {
+                this.props.updateSessionStore({
+                    selectedOverviewOption: SHOWN
+                })
+
+            // If shown, hide when now in logue.
+            } else if (isSelectedLogue && selectedOverviewOption === SHOWN) {
+                this.props.updateSessionStore({
+                    selectedOverviewOption: HIDDEN
+                })
             }
         }
     }
@@ -40,9 +52,13 @@ class OverviewListener extends PureComponent {
 }
 
 const mapStateToProps = ({
-    songStore: { selectedSongIndex },
+    songStore: {
+        isSelectedLogue,
+        selectedSongIndex
+    },
     sessionStore: { selectedOverviewOption }
 }) => ({
+    isSelectedLogue,
     selectedOverviewOption,
     selectedSongIndex
 })
