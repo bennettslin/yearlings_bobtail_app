@@ -5,31 +5,22 @@ import cx from 'classnames'
 import StopPropagationDispatcher from '../../dispatchers/StopPropagationDispatcher'
 import DotSequence from '../DotSequence'
 import Underline from './Underline'
-import AccessLetter from '../Access/Letter'
 
 import { getPrefixedDotLetterClassNames } from 'helpers/dot'
 // import { getPropsAreShallowEqual } from 'helpers/general'
 import { populateRefs } from 'helpers/ref'
 
-import { ENTER } from 'constants/access'
-
 class Anchor extends PureComponent {
 
     static propTypes = {
         // From parent.
-        className: PropTypes.string,
         isAccessed: PropTypes.bool,
         isSelected: PropTypes.bool,
         isDotAnchor: PropTypes.bool,
         isWikiTextAnchor: PropTypes.bool,
-        omitAccessIcon: PropTypes.bool,
         doBypassStopPropagation: PropTypes.bool,
         sequenceDotKeys: PropTypes.object,
-        handleAnchorClick: PropTypes.func,
-        children: PropTypes.oneOfType([
-            PropTypes.array,
-            PropTypes.element
-        ])
+        handleAnchorClick: PropTypes.func
     }
 
     // shouldComponentUpdate(nextProps) {
@@ -61,14 +52,11 @@ class Anchor extends PureComponent {
     render() {
 
         const {
-            className,
             isAccessed,
             isSelected,
             isDotAnchor,
             isWikiTextAnchor,
-            omitAccessIcon,
-            sequenceDotKeys,
-            children
+            sequenceDotKeys
         } = this.props
 
         return (
@@ -77,9 +65,6 @@ class Anchor extends PureComponent {
                     'Anchor',
 
                     isAccessed && !isSelected && 'Anchor__accessed',
-
-                    // "Child accessed letter."
-                    isAccessed && !isSelected && 'CaLEnter',
 
                     !isSelected && 'Anchor__selectable',
 
@@ -101,9 +86,7 @@ class Anchor extends PureComponent {
                      */
                     !sequenceDotKeys &&
                     !isWikiTextAnchor &&
-                        'Anchor__alwaysVisible',
-
-                    className
+                        'Anchor__alwaysVisible'
                 )}
                 {...{
                     onClick: this._handleClick,
@@ -131,18 +114,6 @@ class Anchor extends PureComponent {
                     />
                 )}
 
-                {children}
-
-                {!omitAccessIcon && (
-                    <AccessLetter
-                        {...{
-                            inTextAnchor: !isDotAnchor,
-                            inButtonOrDotAnchor: isDotAnchor,
-                            showIfAccessed: isAccessed && !isSelected,
-                            accessKey: ENTER
-                        }}
-                    />
-                )}
                 <StopPropagationDispatcher {...{ getRefs: this._getRefs }} />
             </a>
         )
