@@ -8,7 +8,7 @@ import SobbingShielding from './Instances/SobbingShielding'
 import {
     HURT_CONSOLING,
     SOBBING_SHIELDING
-} from '../../../../../scene/instanceKeys/estherMother'
+} from 'scene/instanceKeys/estherMother'
 
 const INSTANCES_MAP = {
     [HURT_CONSOLING]: HurtConsoling,

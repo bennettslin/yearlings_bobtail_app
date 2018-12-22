@@ -10,7 +10,7 @@ import {
     TANTRUM,
     SOBBING,
     STARING
-} from '../../../../../scene/instanceKeys/christopher'
+} from 'scene/instanceKeys/christopher'
 
 const INSTANCES_MAP = {
     [TANTRUM]: Tantrum,

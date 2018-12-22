@@ -12,7 +12,7 @@ import {
     FENDING_OFF,
     COWGIRL,
     BLOWJOB
-} from '../../../../../scene/instanceKeys/miriamBennett'
+} from 'scene/instanceKeys/miriamBennett'
 
 const INSTANCES_MAP = {
     [ASLEEP_FEARFUL]: AsleepFearful,

@@ -38,7 +38,7 @@ import {
     STOIC,
     WISTFUL,
     SHEEPISH
-} from '../../../../../scene/instanceKeys/preteenBennett'
+} from 'scene/instanceKeys/preteenBennett'
 
 const INSTANCES_MAP = {
     [CAUTIOUS]: Cautious,

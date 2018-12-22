@@ -8,7 +8,7 @@ import BlissfulGuilty from './Instances/BlissfulGuilty'
 import {
     REASSURING_ENCHANTED,
     BLISSFUL_GUILTY
-} from '../../../../../scene/instanceKeys/christopherBennett'
+} from 'scene/instanceKeys/christopherBennett'
 
 const INSTANCES_MAP = {
     [REASSURING_ENCHANTED]: ReassuringEnchanted,

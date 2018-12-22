@@ -13,13 +13,13 @@ import {
     STOOPING,
     COMFORTING,
     ARGUING
-} from '../../../../../scene/instanceKeys/mother'
+} from 'scene/instanceKeys/mother'
 
 import {
     PRESENT,
     FUTURE,
     EPILOGUE
-} from '../../../../../scene/instanceKeys/songs'
+} from 'scene/instanceKeys/songs'
 
 const INSTANCES_MAP = {
     [STOOPING]: Stooping,

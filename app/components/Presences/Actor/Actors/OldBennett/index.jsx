@@ -6,7 +6,7 @@ import Prologue from './Instances/Prologue'
 
 import {
     PROLOGUE
-} from '../../../../../scene/instanceKeys/songs'
+} from 'scene/instanceKeys/songs'
 
 const INSTANCES_MAP = {
     [PROLOGUE]: Prologue

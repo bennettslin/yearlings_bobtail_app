@@ -6,7 +6,7 @@ import Cemetery from './Instances/Cemetery'
 
 import {
     CEMETERY
-} from '../../../../../scene/instanceKeys/songs'
+} from 'scene/instanceKeys/songs'
 
 const INSTANCES_MAP = {
     [CEMETERY]: Cemetery

@@ -83,7 +83,7 @@ import {
     ALLEY,
     BROKEN_HEARTED,
     DEMONSTRATION
-} from '../../../../../scene/instanceKeys/bennett'
+} from 'scene/instanceKeys/bennett'
 
 import {
     EATING,
@@ -109,7 +109,7 @@ import {
     PRESENT,
     FUTURE,
     EL_TORITO
-} from '../../../../../scene/instanceKeys/songs'
+} from 'scene/instanceKeys/songs'
 
 const INSTANCES_MAP = {
     [BREAKUP_DEJECTED]: BreakupDejected,

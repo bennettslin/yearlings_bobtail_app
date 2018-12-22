@@ -8,7 +8,7 @@ import DryingTears from './Instances/DryingTears'
 import {
     HORSING,
     DRYING_TEARS
-} from '../../../../../scene/instanceKeys/bennettStephanie'
+} from 'scene/instanceKeys/bennettStephanie'
 
 const INSTANCES_MAP = {
     [HORSING]: Horsing,

@@ -6,7 +6,7 @@ import ReachingReflection from './Instances/ReachingReflection'
 
 import {
     REACHING_REFLECTION
-} from '../../../../../scene/instanceKeys/liz'
+} from 'scene/instanceKeys/liz'
 
 const INSTANCES_MAP = {
     [REACHING_REFLECTION]: ReachingReflection

@@ -6,7 +6,7 @@ import Eating from './Instances/Eating'
 
 import {
     EATING
-} from '../../../../../scene/instanceKeys/songs'
+} from 'scene/instanceKeys/songs'
 
 const INSTANCES_MAP = {
     [EATING]: Eating

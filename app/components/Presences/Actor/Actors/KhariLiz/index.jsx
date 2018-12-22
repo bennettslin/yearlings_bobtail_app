@@ -10,7 +10,7 @@ import {
     JOKING_LAUGHING,
     PROTECTIVE_CONCERNED,
     CARESS
-} from '../../../../../scene/instanceKeys/khariLiz'
+} from 'scene/instanceKeys/khariLiz'
 
 const INSTANCES_MAP = {
     [JOKING_LAUGHING]: Joking,

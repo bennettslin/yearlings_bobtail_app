@@ -6,7 +6,7 @@ import CharmedSchoolbus from './Instances/CharmedSchoolbus'
 
 import {
     CHARMED_SCHOOLBUS
-} from '../../../../../scene/instanceKeys/bradSasha'
+} from 'scene/instanceKeys/bradSasha'
 
 const INSTANCES_MAP = {
     [CHARMED_SCHOOLBUS]: CharmedSchoolbus

@@ -8,7 +8,7 @@ import PopularGirl from './Instances/PopularGirl'
 import {
     INDIGNANT,
     POPULAR_GIRL
-} from '../../../../../scene/instanceKeys/sasha'
+} from 'scene/instanceKeys/sasha'
 
 const INSTANCES_MAP = {
     [INDIGNANT]: Indignant,

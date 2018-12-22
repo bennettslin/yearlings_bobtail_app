@@ -10,7 +10,7 @@ import {
     HARD_ON_REFLECTION,
     MISSIONARY_REFLECTION,
     AFTERGLOW_REFLECTION
-} from '../../../../../scene/instanceKeys/bennettLiz'
+} from 'scene/instanceKeys/bennettLiz'
 
 const INSTANCES_MAP = {
     [HARD_ON_REFLECTION]: HardOnReflection,

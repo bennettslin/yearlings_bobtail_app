@@ -6,7 +6,7 @@ import ShoesReflection from './Instances/ShoesReflection'
 
 import {
     SHOES_REFLECTION
-} from '../../../../../scene/instanceKeys/bennett'
+} from 'scene/instanceKeys/bennett'
 
 const INSTANCES_MAP = {
     [SHOES_REFLECTION]: ShoesReflection

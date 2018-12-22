@@ -9,9 +9,9 @@ import Epilogue from './Instances/Epilogue'
 import {
     PRINCIPAL,
     PUNCHING
-} from '../../../../../scene/instanceKeys/tristan'
+} from 'scene/instanceKeys/tristan'
 
-import { EPILOGUE } from '../../../../../scene/instanceKeys/songs'
+import { EPILOGUE } from 'scene/instanceKeys/songs'
 
 const INSTANCES_MAP = {
     [PRINCIPAL]: Principal,

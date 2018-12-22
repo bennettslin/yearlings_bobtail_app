@@ -6,7 +6,7 @@ import TyingTether from './Instances/TyingTether'
 
 import {
     TYING_TETHER
-} from '../../../../../scene/instanceKeys/bradBennett'
+} from 'scene/instanceKeys/bradBennett'
 
 const INSTANCES_MAP = {
     [TYING_TETHER]: TyingTether

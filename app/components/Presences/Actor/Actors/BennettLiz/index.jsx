@@ -28,7 +28,7 @@ import {
     GETTING_DARK,
     CLIFF,
     FINAL_DREAM
-} from '../../../../../scene/instanceKeys/bennettLiz'
+} from 'scene/instanceKeys/bennettLiz'
 
 const INSTANCES_MAP = {
     [GINGERBREAD_PRISON]: GingerbreadPrison,

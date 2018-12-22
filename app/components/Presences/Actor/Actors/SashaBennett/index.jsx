@@ -9,9 +9,9 @@ import Epilogue from './Instances/Epilogue'
 import {
     MERMAID,
     COMFORTING_HUMILIATED
-} from '../../../../../scene/instanceKeys/sashaBennett'
+} from 'scene/instanceKeys/sashaBennett'
 
-import { EPILOGUE } from '../../../../../scene/instanceKeys/songs'
+import { EPILOGUE } from 'scene/instanceKeys/songs'
 
 const INSTANCES_MAP = {
     [MERMAID]: Mermaid,

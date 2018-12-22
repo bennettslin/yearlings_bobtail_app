@@ -16,12 +16,12 @@ import {
     PERFUMING,
     TENNIS,
     REVERSING
-} from '../../../../../scene/instanceKeys/miriam'
+} from 'scene/instanceKeys/miriam'
 
 import {
     GOPI,
     EPILOGUE
-} from '../../../../../scene/instanceKeys/songs'
+} from 'scene/instanceKeys/songs'
 
 const INSTANCES_MAP = {
     [INFANT_CURIOUS]: InfantCurious,

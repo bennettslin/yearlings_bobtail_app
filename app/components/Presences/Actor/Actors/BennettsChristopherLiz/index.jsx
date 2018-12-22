@@ -6,7 +6,7 @@ import Epilogue from './Instances/Epilogue'
 
 import {
     EPILOGUE
-} from '../../../../../scene/instanceKeys/songs'
+} from 'scene/instanceKeys/songs'
 
 const INSTANCES_MAP = {
     [EPILOGUE]: Epilogue

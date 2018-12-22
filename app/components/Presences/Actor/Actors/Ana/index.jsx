@@ -18,7 +18,7 @@ import {
     SQUATTING,
     CHUCKLING,
     SMIRKING
-} from '../../../../../scene/instanceKeys/ana'
+} from 'scene/instanceKeys/ana'
 
 import {
     EATING,
@@ -29,7 +29,7 @@ import {
     PERFORMING,
     WAITING,
     EPILOGUE
-} from '../../../../../scene/instanceKeys/songs'
+} from 'scene/instanceKeys/songs'
 
 const INSTANCES_MAP = {
     [SQUATTING]: Squatting,

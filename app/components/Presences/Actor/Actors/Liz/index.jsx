@@ -30,7 +30,7 @@ import {
     DEFENDING,
     NOT_HUNGRY,
     ASLEEP_COUCH
-} from '../../../../../scene/instanceKeys/liz'
+} from 'scene/instanceKeys/liz'
 
 import {
     DATE_ENDING,
@@ -43,7 +43,7 @@ import {
     RUMPLED_LINENS,
     LEAVING_CRUMBLED,
     EL_TORITO
-} from '../../../../../scene/instanceKeys/songs'
+} from 'scene/instanceKeys/songs'
 
 const INSTANCES_MAP = {
     [DATE_ENDING]: DateEnding,

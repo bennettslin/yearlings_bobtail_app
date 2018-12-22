@@ -7,11 +7,11 @@ import Greeting from './Instances/Greeting'
 
 import {
     NOOGIE
-} from '../../../../../scene/instanceKeys/miriamTristan'
+} from 'scene/instanceKeys/miriamTristan'
 
 import {
     GREETING
-} from '../../../../../scene/instanceKeys/songs'
+} from 'scene/instanceKeys/songs'
 
 const INSTANCES_MAP = {
     [NOOGIE]: Noogie,

@@ -10,12 +10,12 @@ import Epilogue from './Instances/Epilogue'
 import {
     CURIOUS,
     SNICKERING
-} from '../../../../../scene/instanceKeys/esther'
+} from 'scene/instanceKeys/esther'
 
 import {
     YOUNG_CHILD,
     EPILOGUE
-} from '../../../../../scene/instanceKeys/songs'
+} from 'scene/instanceKeys/songs'
 
 const INSTANCES_MAP = {
     [CURIOUS]: Curious,
