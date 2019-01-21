@@ -23,18 +23,18 @@ class SliderAccess extends PureComponent {
     }
 
     render() {
-        const {
-            isLyricLogue
-        } = this.props
+        const { isLyricLogue } = this.props
 
         return (
             <AccessLetters
-                accessIconsName="sliderRewindForward"
-                showIfAccessed={!isLyricLogue}
-                accessKeys={[
-                    PREVIOUS_VERSE_KEY,
-                    NEXT_VERSE_KEY
-                ]}
+                {...{
+                    accessIconsName: 'slider',
+                    showIfAccessed: !isLyricLogue,
+                    accessKeys: [
+                        PREVIOUS_VERSE_KEY,
+                        NEXT_VERSE_KEY
+                    ]
+                }}
             />
         )
     }
