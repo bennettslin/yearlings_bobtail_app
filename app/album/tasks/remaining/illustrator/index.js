@@ -5,11 +5,11 @@ import cardboards from './cardboards'
 import cutouts from './cutouts'
 import fixtures from './fixtures'
 import flats from './flats'
-import furniture from './furniture'
+import furnitures from './furnitures'
 import panels from './panels'
 import puppets from './puppets'
 
-export const illustrator = {
+export const illustratorRemainingTasks = {
     app,
     backdrops,
     bubbles,
@@ -17,7 +17,7 @@ export const illustrator = {
     cutouts,
     fixtures,
     flats,
-    furniture,
+    furnitures,
     panels,
     puppets
 }
@@ -30,7 +30,7 @@ export default [
     ...cutouts,
     ...fixtures,
     ...flats,
-    ...furniture,
+    ...furnitures,
     ...panels,
     ...puppets
 ]
