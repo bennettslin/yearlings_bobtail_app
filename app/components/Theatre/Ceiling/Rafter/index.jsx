@@ -35,6 +35,7 @@ const CeilingRafter = ({
         <InlineSvg
             {...{
                 className: cx(
+                    'ceilingRafter',
                     'fillTransition__dimTheatre'
                 ),
                 title: 'ceiling rafter'
