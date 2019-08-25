@@ -6,8 +6,6 @@ import { connect } from 'react-redux'
 import InlineSvg from 'modules/InlineSvg'
 import proscenium from 'assets/svgs/theatre/proscenium'
 
-import DramaMasks from './DramaMasks'
-
 const mapStateToProps = ({
     viewportStore: {
         prosceniumStore: {
@@ -30,7 +28,7 @@ const Proscenium = ({
     prosceniumWidth,
     prosceniumHeight
 }) => (
-    <div
+    <InlineSvg
         {...{
             className: cx(
                 'Proscenium',
@@ -41,22 +39,16 @@ const Proscenium = ({
                 left: `${prosceniumLeft}px`,
                 width: `${prosceniumWidth}px`,
                 height: `${prosceniumHeight}px`
-            }
+            },
+            svgClassName: cx(
+                'proscenium',
+                'fillTransition__dimTheatre'
+            ),
+            title: 'proscenium'
         }}
     >
-        <InlineSvg
-            {...{
-                className: cx(
-                    'proscenium',
-                    'fillTransition__dimTheatre'
-                ),
-                title: 'proscenium'
-            }}
-        >
-            {proscenium}
-        </InlineSvg>
-        <DramaMasks />
-    </div>
+        {proscenium}
+    </InlineSvg>
 )
 
 Proscenium.propTypes = {
