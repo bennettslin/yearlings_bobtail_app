@@ -14,16 +14,15 @@ class ThingsDashboard extends PureComponent {
         presenceType: PropTypes.string,
         presenceKey: PropTypes.string,
         kilobytes: PropTypes.number,
-        selectPresenceType: PropTypes.func.isRequired,
-        selectPresenceKey: PropTypes.func.isRequired
+        selectPresence: PropTypes.func.isRequired
     }
 
-    selectPresenceType = ({ target: { value: presenceType } }) => {
-        this.props.selectPresenceType(presenceType)
+    selectPresenceType = ({ target: { value: type } }) => {
+        this.props.selectPresence({ type })
     }
 
-    selectPresenceKey = ({ target: { value: presenceKey } }) => {
-        this.props.selectPresenceKey(presenceKey)
+    selectPresenceKey = ({ target: { value: key } }) => {
+        this.props.selectPresence({ key })
     }
 
     render() {
