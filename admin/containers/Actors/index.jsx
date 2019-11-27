@@ -6,8 +6,6 @@ import scrollIntoView from 'scroll-into-view'
 import PreviewerSvg from '../Previewer/Svg'
 import PreviewerDashboard from '../Previewer/Dashboard'
 
-import { getViewBoxSize } from 'modules/PresenceSvg/helper/size'
-
 import { getKeyName } from 'managers/Key/helper'
 
 import { capitaliseForClassName } from 'helpers/format'
@@ -23,7 +21,7 @@ import {
     setPresenceInQueryStrings
 } from '../../utils/storage'
 
-import { getSvgMapForWholeActor } from '../../utils/svg'
+import { getPreviewerSvgMapForActor } from '../../utils/svg'
 
 class Actors extends PureComponent {
     constructor(props) {
@@ -41,8 +39,6 @@ class Actors extends PureComponent {
 
         this.state = {
             ...presenceFromStorage,
-            viewBoxWidth: 0,
-            viewBoxHeight: 0,
             kilobytes: 0
         }
     }
@@ -61,7 +57,7 @@ class Actors extends PureComponent {
         let presenceType = type,
             presenceKey = key
         if (type) {
-            presenceKey = keys(getSvgMapForWholeActor(type))[0]
+            presenceKey = keys(getPreviewerSvgMapForActor(type))[0]
         } else if (key) {
             presenceType = this.state.presenceType
         }
@@ -84,14 +80,7 @@ class Actors extends PureComponent {
     }
 
     handleProcessSvg = (svgString) => {
-        const {
-            viewBoxWidth,
-            viewBoxHeight
-        } = getViewBoxSize(svgString)
-
         this.setState({
-            viewBoxWidth,
-            viewBoxHeight,
             kilobytes: svgString.length / 1024
         })
     }
@@ -129,7 +118,7 @@ class Actors extends PureComponent {
                 kilobytes
             } = this.state,
 
-            svgMap = getSvgMapForWholeActor(presenceType)
+            svgMap = getPreviewerSvgMapForActor(presenceType)
 
         return (
             <div
