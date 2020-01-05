@@ -36,16 +36,16 @@ class Sky extends PureComponent {
             )}>
                 <div
                     className={cx(
-                        'Season',
-                        `Season__${sceneSeason}`,
+                        'TimeOfDay',
+                        `TimeOfDay__${sceneTime}`,
                         'Sky__filter',
                         'abF'
                     )}
                 />
                 <div
                     className={cx(
-                        'TimeOfDay',
-                        `TimeOfDay__${sceneTime}`,
+                        'Season',
+                        `Season__${sceneSeason}`,
                         'Sky__filter',
                         'abF'
                     )}
