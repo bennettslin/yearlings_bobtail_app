@@ -1,4 +1,4 @@
-// Reducers for lyric and carousel state.
+// Reducers for activated state.
 import { ACTIVATED_STORE } from '../storeKeys'
 import { ACTIVATED_DEFAULTS } from '../defaultStates'
 
