@@ -1,12 +1,12 @@
 import actors from './actors'
 import things from './things'
 
-const _recurseToDeleteNull = object => {
+const _recurseForCleanup = object => {
     Object.keys(object).forEach(key => {
         if (object[key] === null) {
             delete object[key]
         } else if (typeof object[key] === 'object') {
-            if (!_recurseToDeleteNull(object[key])) {
+            if (!_recurseForCleanup(object[key])) {
                 delete object[key]
             }
         }
@@ -17,8 +17,8 @@ const _recurseToDeleteNull = object => {
     }
 }
 
-_recurseToDeleteNull(actors)
-_recurseToDeleteNull(things)
+_recurseForCleanup(actors)
+_recurseForCleanup(things)
 
 export default {
     actors,
