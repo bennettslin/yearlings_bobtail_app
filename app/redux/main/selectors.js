@@ -12,7 +12,6 @@ import {
     mapIsLyricLogue
 } from '../lyric/selectors'
 import { mapLyricDynamicHeight } from '../lyricHeight/selectors'
-import { mapIsLogueOverviewShown } from '../option/selectors'
 import { mapIsOverlayShown } from '../overlay/selectors'
 import { mapIsOverviewShown } from '../overview/selectors'
 import { mapIsTipsShown } from '../tips/selectors'
@@ -56,7 +55,6 @@ export const mapIsShelfLeftShown = createSelector(
     mapCanLyricCarouselEnter,
     mapLyricAnnotationIndex,
     mapIsLyricLogue,
-    mapIsLogueOverviewShown,
     mapIsOverviewShown,
     mapIsTipsShown,
     (
@@ -68,7 +66,6 @@ export const mapIsShelfLeftShown = createSelector(
         canLyricCarouselEnter,
         lyricAnnotationIndex,
         isLyricLogue,
-        isLogueOverviewShown,
         isOverviewShown,
         isTipsShown
     ) => getIsShelfLeftShown({
@@ -80,7 +77,6 @@ export const mapIsShelfLeftShown = createSelector(
         canLyricCarouselEnter,
         lyricAnnotationIndex,
         isLyricLogue,
-        isLogueOverviewShown,
         isOverviewShown,
         isTipsShown
     })
