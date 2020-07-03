@@ -6,7 +6,7 @@ import {
     VERSE_BEFORE_PREFIX,
     VERSE_AFTER_PREFIX,
     VERSE_CURSOR_CHILD_PREFIX
-} from '../../../constants/verseCursor'
+} from '../../../constants/cursor'
 import {
     COLOUR__PAST__LIGHTER,
     COLOUR__PAST__LIGHT,
@@ -48,7 +48,7 @@ const VerseCursorStylesheets = () => (
         />
         <Stylesheet
             {...{
-                className: 'VerseCursorStylesheet__lyricsLockedBefore',
+                className: 'VerseCursorStylesheet__lockedBefore',
                 indices: getArrayOfLength(getMaxVerseCountForAlbum()),
                 parentPrefix: `TW__lyricsLocked .${VERSE_BEFORE_PREFIX}`,
                 childPrefix: VERSE_CURSOR_CHILD_PREFIX,
@@ -61,7 +61,7 @@ const VerseCursorStylesheets = () => (
         />
         <Stylesheet
             {...{
-                className: 'VerseCursorStylesheet__lyricsLockedAfter',
+                className: 'VerseCursorStylesheet__lockedAfter',
                 indices: getArrayOfLength(getMaxVerseCountForAlbum()),
                 parentPrefix: `TW__lyricsLocked .${VERSE_AFTER_PREFIX}`,
                 childPrefix: VERSE_CURSOR_CHILD_PREFIX,
