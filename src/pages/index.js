@@ -4,11 +4,10 @@ import { createStore } from 'redux'
 import { Provider } from 'react-redux'
 import { devToolsEnhancer } from 'redux-devtools-extension'
 
-import rootReducer, { getCombinedReducers } from '../../app/redux'
+import { getCombinedReducers } from '../../app/redux'
 
 const store = createStore(
-    // rootReducer,
-    getCombinedReducers(5),
+    getCombinedReducers(),
     devToolsEnhancer()
 )
 
