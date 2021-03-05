@@ -1,8 +1,8 @@
 export const logVerseSelect = ({
-    selectedSongIndex,
+    songIndex,
     verseIndex,
     fromPlayerListen,
-    fromPlayerEndRepeat,
+    fromPlayerEnd,
 
 }) => {
     let action = 'verse'
@@ -11,13 +11,13 @@ export const logVerseSelect = ({
             'playerRepeat' :
             'playerListen'
 
-    } else if (fromPlayerEndRepeat) {
-        action = 'playerEndRepeat'
+    } else if (fromPlayerEnd) {
+        action = 'playerEnd'
     }
 
     logSelect({
         action,
-        song: selectedSongIndex,
+        song: songIndex,
         verse: verseIndex,
     })
 }
