@@ -1,28 +1,48 @@
-import React from 'react'
-import PropTypes from 'prop-types'
+import React, { useEffect } from 'react'
 import cx from 'classnames'
+import { Helmet } from 'react-helmet'
 import Texts from '../../components/Texts'
+import { ALBUM_TITLE } from '../../constants/paths'
 import './style'
 
-const DeprecatedContainer = () => (
-    <div
-        {...{
-            className: cx(
-                'DeprecatedContainer',
-                'fontColour__title',
-                'fontSize__largeTitle',
-                'Rancho',
-                'abF',
-                'fCC',
-            ),
-        }}
-    >
-        <Texts {...{ text: 'Sorry, this browser is not supported.' }} />
-    </div >
-)
+const DEPRECATED_TEXT = 'Sorry, this browser is not supported.'
 
-DeprecatedContainer.propTypes = {
-    didMount: PropTypes.bool.isRequired,
+const DeprecatedContainer = () => {
+    useEffect(() => {
+        logServe(
+            'Deprecated container loaded.',
+            {
+                action: 'container',
+                label: 'deprecated',
+            },
+        )
+    }, [])
+
+    return (
+        <div
+            {...{
+                className: cx(
+                    'DeprecatedContainer',
+                    'fontColour__title',
+                    'fontSize__largeTitle',
+                    'Rancho',
+                    'abF',
+                    'fCC',
+                ),
+            }}
+        >
+            <Helmet>
+                <title>{`Deprecated | ${ALBUM_TITLE}`}</title>
+                <meta
+                    {...{
+                        name: 'description',
+                        content: DEPRECATED_TEXT,
+                    }}
+                />
+            </Helmet>
+            <Texts {...{ text: DEPRECATED_TEXT }} />
+        </div >
+    )
 }
 
 export default DeprecatedContainer
