@@ -4,11 +4,11 @@ import cx from 'classnames'
 import Texts from '../../../Texts'
 import './style'
 
-const PromoTitle = ({ title }) => (
+const PromoViewTitle = ({ title }) => Boolean(title) && (
     <div
         {...{
             className: cx(
-                'PromoTitle',
+                'PromoViewTitle',
                 'fontColour__title',
                 'fontSize__largeTitle',
                 'Rancho',
@@ -19,8 +19,8 @@ const PromoTitle = ({ title }) => (
     </div>
 )
 
-PromoTitle.propTypes = {
-    title: PropTypes.string.isRequired,
+PromoViewTitle.propTypes = {
+    title: PropTypes.string,
 }
 
-export default PromoTitle
+export default PromoViewTitle
