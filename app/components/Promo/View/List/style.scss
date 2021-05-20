@@ -1,0 +1,7 @@
+@import '../../../../scss/constants/icon';
+
+.PromoViewList {
+    &:not(:first-child) {
+        padding-top: $margin__thick * 2;
+    }
+}
