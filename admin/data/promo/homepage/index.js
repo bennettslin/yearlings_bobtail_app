@@ -21,22 +21,22 @@ export default getFormattedSlideMetadata({
             title: 'Proof of humanity',
             paragraph: [
                 {
-                    anchor: `Raw music scores`,
+                    anchor: `Music scores`,
                     externalLink: `https://bobtail.substack.com/p/raw-music-scores`,
                 },
                 { breakTag: true },
                 {
-                    anchor: `Raw illustrated heads`,
+                    anchor: `Illustrated heads`,
                     externalLink: `https://bobtail.substack.com/p/raw-illustrated-heads`,
                 },
                 { breakTag: true },
                 {
-                    anchor: `Raw illustrated bodies`,
+                    anchor: `Illustrated bodies`,
                     externalLink: `https://bobtail.substack.com/p/raw-illustrated-bodies`,
                 },
                 { breakTag: true },
                 {
-                    anchor: `Old Instagram posts`,
+                    anchor: `Instagram posts`,
                     externalLink: `https://bobtail.substack.com/p/old-instagram-posts`,
                 },
                 `: How the drawings were rendered as svg files.`,
