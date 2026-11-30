@@ -39,7 +39,13 @@ export default getFormattedSlideMetadata({
                     anchor: `Old Instagram posts`,
                     externalLink: `https://bobtail.substack.com/p/old-instagram-posts`,
                 },
-                `: How I rendered the drawings as svg files.`,
+                `: How the drawings were rendered as svg files.`,
+                { breakTag: true },
+                {
+                    anchor: `GitHub repo`,
+                    externalLink: `https://github.com/bennettslin/yearlings_bobtail_app`,
+                },
+                `: Codebase and commit history for the audio webcomic.`,
             ],
         },
         {
