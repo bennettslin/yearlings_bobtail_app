@@ -23,9 +23,9 @@ export default {
                 isItalic: true,
                 lyric: `Ulysses`,
             },
-            `of Rock Albums"`,
+            `of rock albums"`,
         ],
-        plainTitle: `The "Ulysses of Rock Albums"`,
+        plainTitle: `The "Ulysses of rock albums"`,
         description: `Artist and project onesheet.`,
     }),
 

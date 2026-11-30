@@ -18,6 +18,31 @@ export default getFormattedSlideMetadata({
         //     promoKeys: PITCH_KEYS,
         // },
         {
+            title: 'Proof of humanity',
+            paragraph: [
+                {
+                    anchor: `Raw music scores`,
+                    externalLink: `https://bobtail.substack.com/p/raw-music-scores`,
+                },
+                { breakTag: true },
+                {
+                    anchor: `Raw illustrated heads`,
+                    externalLink: `https://bobtail.substack.com/p/raw-illustrated-heads`,
+                },
+                { breakTag: true },
+                {
+                    anchor: `Raw illustrated bodies`,
+                    externalLink: `https://bobtail.substack.com/p/raw-illustrated-bodies`,
+                },
+                { breakTag: true },
+                {
+                    anchor: `Old Instagram posts`,
+                    externalLink: `https://bobtail.substack.com/p/old-instagram-posts`,
+                },
+                `: How I rendered the drawings as svg files.`,
+            ],
+        },
+        {
             title: 'Contact us',
             paragraph: CONTACT_TEXT,
         },
