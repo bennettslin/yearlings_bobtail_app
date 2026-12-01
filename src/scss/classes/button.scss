@@ -1,6 +1,10 @@
 @import '../constants/colour';
 @import '../constants/hue';
 
+.ButtonIcon {
+    .arrow { fill: $colour__navigation; };
+}
+
 .ButtonIcon__audioFastForward {
     fill: $colour__future__bold;
     transform: scaleX(-1);
@@ -44,11 +48,6 @@
 
 .ButtonIcon__carouselNext {
     transform: scaleX(-1);
-    .arrow { fill: $colour__navigation };
-}
-
-.ButtonIcon__carouselPrevious {
-    .arrow { fill: $colour__navigation; };
 }
 
 .ButtonIcon__lyricEar {
@@ -56,7 +55,6 @@
 }
 
 .ButtonIcon__lyricExpand {
-    .arrow { fill: $colour__navigation };
     .line { fill: $COLOUR__PAST__LIGHTER };
     .stanzaVerse { fill: $bgColour__formType__verse };
     .stanzaPrechorus { fill: $bgColour__formType__prechorus };

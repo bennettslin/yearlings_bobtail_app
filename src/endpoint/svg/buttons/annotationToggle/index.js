@@ -1,9 +1,9 @@
 import navShown from '../../../../assets/svgs/app/carouselNav/navShown'
-import neitherShown from '../../../../assets/svgs/app/carouselNav/neitherShown'
+import popupShown from '../../../../assets/svgs/app/carouselNav/popupShown'
 
 const ANNOTATION_TOGGLE_MAP = {
     [false]: navShown,
-    [true]: neitherShown,
+    [true]: popupShown,
 }
 
 export default ({ buttonOption }) => {
