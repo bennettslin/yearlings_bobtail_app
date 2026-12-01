@@ -3,10 +3,6 @@
     * Webelos uniform on enraged Bennett?
     * Past, present, and future backgrounds?
     * Schwa stickers?
-    * Bindis?
-    * Icon for single annotation
-    * Update icon for carousel nav
-    * Update icon for success copied
     * Clouds and sky details?
         * Rain in Ash Wednesday?
 
