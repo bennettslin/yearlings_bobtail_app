@@ -55,6 +55,12 @@ import rickshawTown from '../../../../assets/svgs/flats/rickshawTown'
 import rollerCoaster from '../../../../assets/svgs/flats/rollerCoaster'
 import royceHall from '../../../../assets/svgs/flats/royceHall'
 import schoolBungalow from '../../../../assets/svgs/flats/schoolBungalow'
+import snowglobePastLeft from '../../../../assets/svgs/flats/snowglobePastLeft'
+import snowglobePastRight from '../../../../assets/svgs/flats/snowglobePastRight'
+import snowglobePresentLeft from '../../../../assets/svgs/flats/snowglobePresentLeft'
+import snowglobePresentRight from '../../../../assets/svgs/flats/snowglobePresentRight'
+import snowglobeFutureLeft from '../../../../assets/svgs/flats/snowglobeFutureLeft'
+import snowglobeFutureRight from '../../../../assets/svgs/flats/snowglobeFutureRight'
 import stJosephsAnnex from '../../../../assets/svgs/flats/stJosephsAnnex'
 import stJosephsChurch from '../../../../assets/svgs/flats/stJosephsChurch'
 import taiwanHouseFar from '../../../../assets/svgs/flats/taiwanHouseFar'
@@ -206,12 +212,12 @@ export default {
     [ROLLER_COASTER]: rollerCoaster,
     [ROYCE_HALL]: royceHall,
     [SCHOOL_BUNGALOW]: schoolBungalow,
-    [SNOWGLOBE_PAST_LEFT]: taiwanMountainLeft,
-    [SNOWGLOBE_PAST_RIGHT]: taiwanMountainRight,
-    [SNOWGLOBE_PRESENT_LEFT]: taiwanMountainLeft,
-    [SNOWGLOBE_PRESENT_RIGHT]: taiwanMountainRight,
-    [SNOWGLOBE_FUTURE_LEFT]: taiwanMountainLeft,
-    [SNOWGLOBE_FUTURE_RIGHT]: taiwanMountainRight,
+    [SNOWGLOBE_PAST_LEFT]: snowglobePastLeft,
+    [SNOWGLOBE_PAST_RIGHT]: snowglobePastRight,
+    [SNOWGLOBE_PRESENT_LEFT]: snowglobePresentLeft,
+    [SNOWGLOBE_PRESENT_RIGHT]: snowglobePresentRight,
+    [SNOWGLOBE_FUTURE_LEFT]: snowglobeFutureLeft,
+    [SNOWGLOBE_FUTURE_RIGHT]: snowglobeFutureRight,
     [ST_JOSEPHS_ANNEX]: stJosephsAnnex,
     [ST_JOSEPHS_CHURCH]: stJosephsChurch,
     [TAIWAN_HOUSES_CENTRE]: taiwanHousesCentre,
