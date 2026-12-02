@@ -57,11 +57,13 @@ export default {
     [FLAT]: {
         [SNOWGLOBE_FUTURE_LEFT]: {
             yIndex: -1,
-            xPosition: 0,
+            xPosition: 1,
+            zOffset: -1.5,
         },
         [SNOWGLOBE_FUTURE_RIGHT]: {
             yIndex: -1,
-            xPosition: 10.5,
+            xPosition: 8,
+            zOffset: -1.5,
         },
     },
     [PANEL]: {
