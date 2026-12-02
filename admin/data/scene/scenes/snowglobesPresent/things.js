@@ -50,7 +50,7 @@ export default {
     [FLAT]: {
         [SNOWGLOBE_PRESENT_LEFT]: {
             yIndex: -1,
-            xPosition: 2,
+            xPosition: 3.25,
             zOffset: -2.5,
         },
         [SNOWGLOBE_PRESENT_RIGHT]: {
