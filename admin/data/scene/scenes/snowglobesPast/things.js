@@ -35,11 +35,11 @@ export default {
     [FLAT]: {
         [SNOWGLOBE_PAST_LEFT]: {
             yIndex: -1,
-            xPosition: 0,
+            xPosition: 4,
         },
         [SNOWGLOBE_PAST_RIGHT]: {
             yIndex: -1,
-            xPosition: 10.5,
+            xPosition: 9.25,
         },
     },
     [PANEL]: {

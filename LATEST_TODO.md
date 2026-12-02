@@ -1,7 +1,6 @@
 ### Must do
 * Illustrator
     * Webelos uniform on enraged Bennett?
-    * Past, present, and future backgrounds?
     * Clouds and sky details?
         * Rain in Ash Wednesday?
 
