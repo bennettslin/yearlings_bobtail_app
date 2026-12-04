@@ -39,7 +39,7 @@ export default getFormattedSlideMetadata({
                     anchor: `Instagram posts`,
                     externalLink: `https://bobtail.substack.com/p/old-instagram-posts`,
                 },
-                `: How the drawings were rendered as svg files.`,
+                `: How the drawings were rendered as SVG files.`,
                 { breakTag: true },
                 {
                     anchor: `GitHub repo`,
