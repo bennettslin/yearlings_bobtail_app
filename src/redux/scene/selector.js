@@ -3,6 +3,7 @@ import {
     getCubesKeyForScene,
     getSkyTimeForScene,
     getSeasonForScene,
+    getIsRainingForScene,
 } from '../../endpoint/album/scenes'
 import {
     getIsDimRoomScene,
@@ -53,6 +54,15 @@ export const mapSceneSkySeason = createSelector(
         sceneSongIndex,
         sceneSceneIndex,
     ) => getSeasonForScene(sceneSongIndex, sceneSceneIndex),
+)
+
+export const mapIsRaining = createSelector(
+    mapSceneSongIndex,
+    mapSceneSceneIndex,
+    (
+        sceneSongIndex,
+        sceneSceneIndex,
+    ) => getIsRainingForScene(sceneSongIndex, sceneSceneIndex),
 )
 
 export const mapIsEveningTime = createSelector(

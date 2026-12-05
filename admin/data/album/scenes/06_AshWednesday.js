@@ -204,7 +204,7 @@ export default [
             },
         },
         cubes: CATHOLIC_CHURCH_KEY,
-        sky: { time: TIME_NIGHT, season: SEASON_SPRING },
+        sky: { time: TIME_NIGHT, season: SEASON_SPRING, rain: true },
     },
     {
         unitIndex: 7,

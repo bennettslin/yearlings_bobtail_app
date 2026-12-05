@@ -5,13 +5,15 @@ import cx from 'classnames'
 import {
     mapSceneSkyTime,
     mapSceneSkySeason,
+    mapIsRaining,
 } from '../../../redux/scene/selector'
 import './style'
 
 const Sky = () => {
     const
         sceneSkyTime = useSelector(mapSceneSkyTime),
-        sceneSeason = useSelector(mapSceneSkySeason)
+        sceneSeason = useSelector(mapSceneSkySeason),
+        isRaining = useSelector(mapIsRaining)
 
     return (
         <div className={cx(
@@ -59,6 +61,16 @@ const Sky = () => {
                         'Sky__filter',
                         'abF',
                         sceneSeason,
+                    ),
+                }}
+            />
+            <div
+                {...{
+                    className: cx(
+                        'Rain',
+                        'Sky__filter',
+                        'abF',
+                        isRaining && 'isRaining',
                     ),
                 }}
             />

@@ -76,19 +76,22 @@ export const addScenes = (songIndex, song) => {
         sceneCubesKeys = [],
         sceneLayersList = [],
         sceneSkyTimes = [],
-        sceneSkySeasons = []
+        sceneSkySeasons = [],
+        sceneSkyRains = []
 
     scenes.forEach(scene => {
         sceneCubesKeys.push(scene.cubes)
         sceneLayersList.push(scene.layers)
         sceneSkyTimes.push(scene.sky.time || TIME_STAGE)
         sceneSkySeasons.push(scene.sky.season)
+        sceneSkyRains.push(scene.sky.rain || false)
     })
 
     song.sceneCubesKeys = sceneCubesKeys
     song.sceneLayersList = sceneLayersList
     song.sceneSkyTimes = sceneSkyTimes
     song.sceneSkySeasons = sceneSkySeasons
+    song.sceneSkyRains = sceneSkyRains
 }
 
 export const addSceneMetadata = ({

@@ -16,6 +16,51 @@
     }
 }
 
+.Rain.isRaining {
+    // TODO: Rain effect using pure CSS. Keep playing around with this.
+
+  /* Layer multiple raindrop streaks of varying sizes and opacities */
+  background-image: 
+    /* Foreground: thicker, brighter drops */
+    repeating-linear-gradient(
+      105deg,
+      transparent 0px,
+      transparent 40px,
+      rgba(255, 255, 255, 0.2) 40px,
+      rgba(255, 255, 255, 0.2) 42px
+    ),
+    /* Midground: medium drops at a slightly different spacing */
+    repeating-linear-gradient(
+      105deg,
+      transparent 0px,
+      transparent 28px,
+      rgba(255, 255, 255, 0.1) 28px,
+      rgba(255, 255, 255, 0.1) 29px
+    ),
+    /* Background: fine mist/drizzle */
+    repeating-linear-gradient(
+      105deg,
+      transparent 0px,
+      transparent 14px,
+      rgba(255, 255, 255, 0.05) 14px,
+      rgba(255, 255, 255, 0.05) 15px
+    );
+
+  /* Vary background-size per layer to break up the repetition */
+  background-size: 
+    120px 180px,
+    80px 130px,
+    50px 90px,
+    100% 100%;
+    
+  /* Offset positions so streaks don't align into an obvious grid */
+  background-position: 
+    15px 30px,
+    40px 10px,
+    5px 50px,
+    0 0;
+}
+
 .Season__horizon,
 .TimeOfDay__horizon {
     $gradient__sky: linear-gradient(

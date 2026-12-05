@@ -221,7 +221,7 @@ export default [
             },
         },
         cubes: CLIFF_KEY,
-        sky: { time: TIME_EVENING, season: SEASON_WINTER },
+        sky: { time: TIME_EVENING, season: SEASON_WINTER, rain: true },
     },
     {
         unitIndex: 9,
