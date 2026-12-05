@@ -25,7 +25,7 @@ import {
     SEASON_WINTER,
     TIME_AFTERNOON,
     TIME_EVENING,
-    TIME_MORNING,
+    TIME_NIGHT,
     TIME_NOON,
 } from '../../../../src/constants/scene/sky'
 import {
@@ -126,7 +126,7 @@ export default [
             },
         },
         cubes: EL_TORITO_KEY,
-        sky: { time: TIME_MORNING, season: SEASON_SPRING },
+        sky: { time: TIME_NOON, season: SEASON_SPRING },
     },
     {
         unitIndex: 3,
@@ -164,7 +164,7 @@ export default [
             },
         },
         cubes: PAMPAS_KEY,
-        sky: { time: TIME_NOON, season: SEASON_SUMMER },
+        sky: { time: TIME_AFTERNOON, season: SEASON_SUMMER },
     },
     {
         unitIndex: 5,
@@ -197,7 +197,7 @@ export default [
             },
         },
         cubes: WEDDING_KEY,
-        sky: { time: TIME_AFTERNOON, season: SEASON_AUTUMN },
+        sky: { time: TIME_EVENING, season: SEASON_AUTUMN },
     },
     {
         unitIndex: 7,
@@ -221,7 +221,7 @@ export default [
             },
         },
         cubes: CLIFF_KEY,
-        sky: { time: TIME_EVENING, season: SEASON_WINTER, rain: true },
+        sky: { time: TIME_NIGHT, season: SEASON_WINTER, rain: true },
     },
     {
         unitIndex: 9,

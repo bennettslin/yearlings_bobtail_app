@@ -1,7 +1,6 @@
 ### Must do
 * Illustrator
     * Clouds and sky details?
-        * Rain in Ash Wednesday?
 
 ### Good fixes
 * Perfectly center selected annotation in carousel
