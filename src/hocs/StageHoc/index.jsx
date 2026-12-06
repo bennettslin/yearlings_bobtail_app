@@ -20,6 +20,8 @@ const getStageHoc = StageComponent => (
                         width: `${stageWidth}px`,
                         height: `${stageHeight}px`,
                     },
+                    stageWidth,
+                    stageHeight,
                 }}
             />
         )

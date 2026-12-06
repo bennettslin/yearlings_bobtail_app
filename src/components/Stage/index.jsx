@@ -4,9 +4,10 @@ import cx from 'classnames'
 import getStageHoc from '../../hocs/StageHoc'
 import Scene from '../Scene'
 import Sky from '../Scene/Sky'
+import Rain from '../Scene/Rain'
 import Wood from '../Scene/Wood'
 
-const Stage = ({ style }) => {
+const Stage = ({ style, stageWidth = 0, stageHeight = 0 }) => {
     useEffect(() => {
         logMount('Stage')
     }, [])
@@ -23,6 +24,7 @@ const Stage = ({ style }) => {
             }}
         >
             <Sky />
+            <Rain {...{ stageWidth, stageHeight }} />
             <Wood />
             <Scene />
         </div>
@@ -32,6 +34,8 @@ const Stage = ({ style }) => {
 Stage.propTypes = {
     // Passed by stage HOC.
     style: PropTypes.object,
+    stageWidth: PropTypes.number,
+    stageHeight: PropTypes.number,
 }
 
 export default memo(getStageHoc(Stage))

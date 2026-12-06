@@ -2,7 +2,6 @@
 import React from 'react'
 import { useSelector } from 'react-redux'
 import cx from 'classnames'
-import Rain from './Rain'
 import {
     mapSceneSkyTime,
     mapSceneSkySeason,
@@ -63,7 +62,6 @@ const Sky = () => {
                     ),
                 }}
             />
-            <Rain />
         </div>
     )
 }
