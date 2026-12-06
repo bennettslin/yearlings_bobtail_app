@@ -3,9 +3,9 @@ import PropTypes from 'prop-types'
 import cx from 'classnames'
 import getStageHoc from '../../hocs/StageHoc'
 import Scene from '../Scene'
-import Sky from '../Scene/Sky'
-import Rain from '../Scene/Rain'
-import Wood from '../Scene/Wood'
+import Sky from './Sky'
+import Rain from './Rain'
+import Wood from './Wood'
 
 const Stage = ({ style, stageWidth = 0, stageHeight = 0 }) => {
     useEffect(() => {
