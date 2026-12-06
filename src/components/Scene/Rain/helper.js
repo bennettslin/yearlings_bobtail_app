@@ -1,12 +1,13 @@
-export const WIND_RATIO = 0.1
-export const DROP_COLOR = '216, 50%, 60%'
-export const LAYERS = [
+const WIND_RATIO = 0.1
+const DROP_COLOR = '216, 50%, 60%'
+const TIMEOUT_BUFFER = 10
+const LAYERS = [
     /**
      * Lower divisors mean faster and longer raindrops.
      */
-    { opacity: 0.15, minDivisor: 175, maxDivisor: 125, lengthDivisor: 40, count: 300 },
-    { opacity: 0.2, minDivisor: 150, maxDivisor: 100, lengthDivisor: 30, count: 200 },
-    { opacity: 0.25, minDivisor: 125, maxDivisor: 75, lengthDivisor: 20, count: 100 },
+    { opacity: 0.15, minDivisor: 200, maxDivisor: 150, lengthDivisor: 35, count: 300 },
+    { opacity: 0.2, minDivisor: 150, maxDivisor: 100, lengthDivisor: 25, count: 200 },
+    { opacity: 0.25, minDivisor: 100, maxDivisor: 50, lengthDivisor: 15, count: 100 },
 ]
 
 export const resetLayers = canvas => {
@@ -71,6 +72,11 @@ export const redrawRain = (canvas, animationRef) => {
             ctx.stroke()
         }
 
-        requestAnimationFrame(() => redrawRain(canvas, animationRef))
+        setTimeout(
+            () => requestAnimationFrame(
+                () => redrawRain(canvas, animationRef),
+            ),
+            TIMEOUT_BUFFER,
+        )
     }
 }
