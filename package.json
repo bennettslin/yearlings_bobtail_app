@@ -71,6 +71,6 @@
     "redux-devtools-extension": "^2.13.9",
     "sass": "^1.38.0",
     "slugify": "^1.6.5",
-    "webpack": "^5.70.0"
+    "webpack": "^5.113.0"
   }
 }
