@@ -1,48 +1,30 @@
 import React from 'react'
 import PropTypes from 'prop-types'
 import cx from 'classnames'
-import { CSSTransition } from 'react-transition-group'
 import InlineSvg from '../../../../modules/InlineSvg'
+import Transition from '../../../Transition'
 import './style'
 
 const Cloud = ({ children, season, isShown }) => (
-    <CSSTransition
-        appear
-        {...{
-            in: isShown,
-            timeout: {
-                exit: 5000,
-                enter: 0,
-            },
-            // Borrow presence logic for simplicity.
-            classNames: {
-                enterDone: 'Transition__shown',
-            },
-        }}
-    >
-        <div
+    <Transition {...{ isShown }}>
+        <InlineSvg
             {...{
                 className: cx(
-                    'Transition',
+                    'Cloud',
+                    'Transition__child',
+                    'top__transition',
+                    'top__transitionIndex__0',
+                    `Cloud__${season}`,
+                    'abF',
+                ),
+                svgClassName: cx(
+                    `cloud__${season}`,
                 ),
             }}
         >
-            <InlineSvg
-                {...{
-                    className: cx(
-                        'Cloud',
-                        `Cloud__${season}`,
-                        'abF',
-                    ),
-                    svgClassName: cx(
-                        `cloud__${season}`,
-                    ),
-                }}
-            >
-                {children}
-            </InlineSvg>
-        </div>
-    </CSSTransition>
+            {children}
+        </InlineSvg>
+    </Transition>
 )
 
 Cloud.propTypes = {
