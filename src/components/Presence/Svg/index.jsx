@@ -149,95 +149,83 @@ const PresenceSvg = ({
         })
     }
 
-    /**
-     * This parent container exists solely to take the CSS transition
-     * class names. This prevents conflict when the child tries to add
-     * its own class names after svgs have loaded.
-     */
     return (
-        <div
-            {...{
-                className: cx(
-                    'PresenceContainer',
-                ),
-            }}
-        >
-            {(Boolean(onlyOne) || !DEV_RENDER_ONLY_PRESENCES) && !hide && (
-                <InlineSvg
-                    {...{
-                        className: cx(
-                            'Presence',
-                            capitaliseForClassName(presenceType),
-                            getTransitionDelayClass({
-                                transitionKey,
-                                presenceType,
-                                xPosition,
-                                hasWires,
-                            }),
-                            getTransitionDelayIndexClass({
-                                transitionKey,
-                                transitionIndex,
-                                yIndex,
-                                presenceType,
-                                xPosition,
-                                hasWires,
-                            }),
-                            'presence__position',
-                            !noShadow && 'presence__shadow',
-                            trimBottom && 'presence__trimBottom',
-                        ),
-                        style: {
-                            left: `${adjustedLeft.toFixed(2)}%`,
-                            top: `${adjustedTop.toFixed(2)}%`,
-                            width: `${adjustedWidth.toFixed(2)}%`,
-                            height: `${adjustedHeight.toFixed(2)}%`,
-                            ...perspective && {
-                                perspective: `${perspective}em`,
-                            },
+        (Boolean(onlyOne) || !DEV_RENDER_ONLY_PRESENCES) && !hide && (
+            <InlineSvg
+                {...{
+                    className: cx(
+                        'Presence',
+                        'Transition__child',
+                        capitaliseForClassName(presenceType),
+                        getTransitionDelayClass({
+                            transitionKey,
+                            presenceType,
+                            xPosition,
+                            hasWires,
+                        }),
+                        getTransitionDelayIndexClass({
+                            transitionKey,
+                            transitionIndex,
+                            yIndex,
+                            presenceType,
+                            xPosition,
+                            hasWires,
+                        }),
+                        'presence__position',
+                        !noShadow && 'presence__shadow',
+                        trimBottom && 'presence__trimBottom',
+                    ),
+                    style: {
+                        left: `${adjustedLeft.toFixed(2)}%`,
+                        top: `${adjustedTop.toFixed(2)}%`,
+                        width: `${adjustedWidth.toFixed(2)}%`,
+                        height: `${adjustedHeight.toFixed(2)}%`,
+                        ...perspective && {
+                            perspective: `${perspective}em`,
                         },
-                        svgClassName: cx(
-                            presenceKeyClassName,
-                            duplicateKeyClassName,
-                            getSharedClassNames(sharedStyle),
-                        ),
-                        title: convertPresenceKeyToTitle(presenceKey),
-                        preProcessor: preProcessSvg,
-                        // onLoad,
+                    },
+                    svgClassName: cx(
+                        presenceKeyClassName,
+                        duplicateKeyClassName,
+                        getSharedClassNames(sharedStyle),
+                    ),
+                    title: convertPresenceKeyToTitle(presenceKey),
+                    preProcessor: preProcessSvg,
+                    // onLoad,
 
-                        ...hasWires && {
-                            siblingPlacedFront: placedFront,
-                            siblingComponent: (
-                                <Wires
-                                    {...{
-                                        className: cx(
-                                            getTransitionDelayClass({
-                                                isWire: true,
-                                            }),
-                                            getTransitionDelayIndexClass({
-                                                isWire: true,
-                                            }),
-                                        ),
-                                        actorKey,
-                                        presenceType,
-                                        presenceKey,
-                                        adjustedTop,
-                                        adjustedLeft,
-                                        adjustedWidth,
-                                        adjustedHeight,
-                                    }}
-                                />
-                            ),
-                        },
-                    }}
-                >
-                    {getSvgForPresence({
-                        actorKey,
-                        presenceType,
-                        presenceKey,
-                    })}
-                </InlineSvg>
-            )}
-        </div>
+                    ...hasWires && {
+                        siblingPlacedFront: placedFront,
+                        siblingComponent: (
+                            <Wires
+                                {...{
+                                    className: cx(
+                                        getTransitionDelayClass({
+                                            isWire: true,
+                                        }),
+                                        getTransitionDelayIndexClass({
+                                            isWire: true,
+                                        }),
+                                    ),
+                                    actorKey,
+                                    presenceType,
+                                    presenceKey,
+                                    adjustedTop,
+                                    adjustedLeft,
+                                    adjustedWidth,
+                                    adjustedHeight,
+                                }}
+                            />
+                        ),
+                    },
+                }}
+            >
+                {getSvgForPresence({
+                    actorKey,
+                    presenceType,
+                    presenceKey,
+                })}
+            </InlineSvg>
+        )
     )
 }
 

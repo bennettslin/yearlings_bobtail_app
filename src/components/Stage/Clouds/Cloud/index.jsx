@@ -16,21 +16,20 @@ const Cloud = ({ children, season, isShown }) => (
             },
             // Borrow presence logic for simplicity.
             classNames: {
-                enterDone: 'PresenceContainer__shown',
+                enterDone: 'Transition__shown',
             },
         }}
     >
         <div
             {...{
                 className: cx(
-                    'PresenceContainer',
+                    'Transition',
                 ),
             }}
         >
             <InlineSvg
                 {...{
                     className: cx(
-                        'Presence',
                         'Cloud',
                         `Cloud__${season}`,
                         'abF',

@@ -197,6 +197,7 @@ class PreviewerSvg extends PureComponent {
                     {...{
                         className: cx(
                             'Presence',
+                            'Presence__admin',
                             didLoad && 'Presence__adminLoaded',
                             showKilobytes && 'Presence__adminKilobytes',
                             isActor && capitaliseForClassName(ACTOR),
@@ -224,7 +225,6 @@ class PreviewerSvg extends PureComponent {
                 {...{
                     className: cx(
                         'Previewer__scrollChild',
-                        'PresenceContainer__shown',
                     ),
                 }}
             >

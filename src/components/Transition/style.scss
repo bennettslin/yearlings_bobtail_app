@@ -1,6 +1,6 @@
 @import '../../scss/constants/transition';
 
-.Presence {
+.Transition__child {
     opacity: 0;
     & * {
         transition:
@@ -8,7 +8,7 @@
             stroke $TRANSITION_DURATION_PRESENCE;
     }
 
-    .PresenceContainer__shown
+    .Transition__shown
     & {
         opacity: 1;
     }
@@ -16,35 +16,35 @@
 
 // For wires.
 .opacity__transition {
-    :not(.PresenceContainer__shown)
+    :not(.Transition__shown)
     > & {
         opacity: 0;
     }
 }
 
 .top__transition {
-    :not(.PresenceContainer__shown)
+    :not(.Transition__shown)
     > & {
         top: 0 !important;
     }
 }
 
 .left__transition {
-    :not(.PresenceContainer__shown)
+    :not(.Transition__shown)
     > & {
         left: 0 !important;
     }
 }
 
 .right__transition {
-    :not(.PresenceContainer__shown)
+    :not(.Transition__shown)
     > & {
         left: 100% !important;
     }
 }
 
 .path__transition {
-    :not(.PresenceContainer__shown)
+    :not(.Transition__shown)
     > & {
         opacity: 0;
     }
