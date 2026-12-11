@@ -1,3 +1,8 @@
-.Clouds {
+.Cloud {
+    fill: hsl(192, 17%, 87%, 0.2);
 
+    // Temp, obviously.
+    svg {
+        transform: rotate(180deg);
+    }
 }

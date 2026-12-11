@@ -4,10 +4,12 @@ import './style'
 
 const Wood = () => (
     <div
-        className={cx(
-            'Wood',
-            'abF',
-        )}
+        {...{
+            className: cx(
+                'Wood',
+                'abF',
+            ),
+        }}
     />
 )
 
