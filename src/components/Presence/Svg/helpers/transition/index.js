@@ -72,7 +72,7 @@ const getTransitionDelayPrefix = ({
     }
 }
 
-export const getTransitionDelayClass = ({
+const getTransitionDelayClass = ({
     transitionKey,
     presenceType,
     xPosition,
@@ -89,7 +89,7 @@ export const getTransitionDelayClass = ({
     }))}__transition`
 )
 
-export const getTransitionDelayIndexClass = ({
+const getTransitionDelayIndexClass = ({
     transitionKey,
     transitionIndex,
     yIndex,
@@ -97,7 +97,6 @@ export const getTransitionDelayIndexClass = ({
     xPosition,
     hasWires,
     isWire,
-
 }) => (
     `${
         getTransitionDelayPrefix({
@@ -115,4 +114,34 @@ export const getTransitionDelayIndexClass = ({
             isWire,
         })
     }`
+)
+
+export const getTransitionDelayClasses = ({
+    transitionKey,
+    transitionIndex,
+    yIndex,
+    presenceType,
+    xPosition,
+    hasWires,
+    isWire,
+
+}) => (
+    [
+        getTransitionDelayClass({
+            transitionKey,
+            presenceType,
+            xPosition,
+            hasWires,
+            isWire,
+        }),
+        getTransitionDelayIndexClass({
+            transitionKey,
+            transitionIndex,
+            yIndex,
+            presenceType,
+            xPosition,
+            hasWires,
+            isWire,
+        }),
+    ]
 )
