@@ -5,49 +5,46 @@ import { CSSTransition } from 'react-transition-group'
 import InlineSvg from '../../../../modules/InlineSvg'
 import './style'
 
-const Cloud = ({ children, season, isShown }) => {
-
-    return (
-        <CSSTransition
-            appear
+const Cloud = ({ children, season, isShown }) => (
+    <CSSTransition
+        appear
+        {...{
+            in: isShown,
+            timeout: {
+                exit: 5000,
+                enter: 0,
+            },
+            // Borrow presence logic for simplicity.
+            classNames: {
+                enterDone: 'PresenceContainer__shown',
+            },
+        }}
+    >
+        <div
             {...{
-                in: isShown,
-                timeout: {
-                    exit: 5000,
-                    enter: 0,
-                },
-                // Borrow presence logic for simplicity.
-                classNames: {
-                    enterDone: 'PresenceContainer__shown',
-                },
+                className: cx(
+                    'PresenceContainer',
+                ),
             }}
         >
-            <div
+            <InlineSvg
                 {...{
                     className: cx(
-                        'PresenceContainer',
+                        'Presence',
+                        'Cloud',
+                        `Cloud__${season}`,
+                        'abF',
+                    ),
+                    svgClassName: cx(
+                        `cloud__${season}`,
                     ),
                 }}
             >
-                <InlineSvg
-                    {...{
-                        className: cx(
-                            'Presence',
-                            'Cloud',
-                            `Cloud__${season}`,
-                            'abF',
-                        ),
-                        svgClassName: cx(
-                            `cloud__${season}`,
-                        ),
-                    }}
-                >
-                    {children}
-                </InlineSvg>
-            </div>
-        </CSSTransition>
-    )
-}
+                {children}
+            </InlineSvg>
+        </div>
+    </CSSTransition>
+)
 
 Cloud.propTypes = {
     children: PropTypes.node.isRequired,
