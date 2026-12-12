@@ -11,9 +11,6 @@ const Cloud = ({ children, season, isShown }) => (
             {...{
                 className: cx(
                     'Cloud',
-                    'Transition__child',
-                    'top__transition',
-                    'top__transitionIndex__0',
                     `Cloud__${season}`,
                     'abF',
                 ),
