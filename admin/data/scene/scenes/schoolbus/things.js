@@ -54,10 +54,12 @@ export default {
         [DRIVING_HOUSE_LEFT]: {
             yIndex: 1,
             xPosition: 1.7,
+            scaleFactor: 1.2,
         },
         [DRIVING_HOUSE__RIGHT]: {
             yIndex: 1,
             xPosition: 9.3,
+            scaleFactor: 1.2,
         },
     },
     [PANEL]: {
