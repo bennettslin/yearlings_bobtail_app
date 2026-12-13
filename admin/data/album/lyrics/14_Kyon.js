@@ -15,6 +15,7 @@ import {
     OUTRO,
     IS_UNIT_DOT,
 } from '../../../../src/constants/lyrics'
+import { REVIEW } from '../../../containers/Annotations/constants/todos'
 
 export default {
     title: 'क्यों? (Kyon?)',
@@ -813,8 +814,9 @@ export default {
                         `And darling, don't you worry, these were only`,
                         {
                             anchor: `practice cuts`,
+                            todo: REVIEW,
                             card: {
-                                description: `The first time Sita asked about the scars on my forearm, I wryly assured her that they were just for practice. Years later, when I expressed concern after she'd tried cutting for herself, she gave me the same line. The message was clear that I was the cause in more ways than one.`,
+                                description: `The first time Sita asked about the scars on my forearm, I wryly assured her that they were just for practice. Years later, when I expressed concern after she'd tried cutting for herself, she gave me the same line. The message was clear: I was the cause in more ways than one.`,
                                 dotKeys: {
                                     [BACKSTORY]: true,
                                 },
