@@ -1,62 +1,82 @@
 import React from 'react'
 import Cloud from './Cloud'
 import { useSelector } from 'react-redux'
-import { mapSceneSkySeason } from '../../../redux/scene/selector'
+import { mapIsRaining, mapSceneSkySeason } from '../../../redux/scene/selector'
 import cloudSpring from '../../../assets/svgs/theatre/cloudSpring'
 import cloudSummer from '../../../assets/svgs/theatre/cloudSummer'
 import cloudAutumn from '../../../assets/svgs/theatre/cloudAutumn'
 import cloudWinter from '../../../assets/svgs/theatre/cloudWinter'
+import cloudRain from '../../../assets/svgs/theatre/cloudRain'
+import { getIsShownCloud } from './helper'
 import {
+    OVERRIDE_RAIN,
     SEASON_AUTUMN,
-    SEASON_FUTURE,
-    SEASON_MAGIC,
-    SEASON_PAST,
-    SEASON_PRESENT,
     SEASON_SPRING,
     SEASON_SUMMER,
     SEASON_WINTER,
 } from '../../../constants/scene/sky'
 
 const Clouds = () => {
-    const sceneSeason = useSelector(mapSceneSkySeason)
+    const
+        sceneSeason = useSelector(mapSceneSkySeason),
+        isRaining = useSelector(mapIsRaining)
 
     return (
         <>
             <Cloud
                 {...{
                     season: SEASON_SPRING,
-                    isShown:
-                        sceneSeason === SEASON_SPRING ||
-                        sceneSeason === SEASON_PAST,
+                    isShown: getIsShownCloud({
+                        season: SEASON_SPRING,
+                        sceneSeason,
+                        isRaining,
+                    }),
                 }}>
                 {cloudSpring}
             </Cloud>
             <Cloud
                 {...{
                     season: SEASON_SUMMER,
-                    isShown:
-                        sceneSeason === SEASON_SUMMER ||
-                        sceneSeason === SEASON_PRESENT,
+                    isShown: getIsShownCloud({
+                        season: SEASON_SUMMER,
+                        sceneSeason,
+                        isRaining,
+                    }),
                 }}>
                 {cloudSummer}
             </Cloud>
             <Cloud
                 {...{
                     season: SEASON_AUTUMN,
-                    isShown:
-                        sceneSeason === SEASON_AUTUMN ||
-                        sceneSeason === SEASON_MAGIC,
+                    isShown: getIsShownCloud({
+                        season: SEASON_AUTUMN,
+                        sceneSeason,
+                        isRaining,
+                    }),
                 }}>
                 {cloudAutumn}
             </Cloud>
             <Cloud
                 {...{
                     season: SEASON_WINTER,
-                    isShown:
-                        sceneSeason === SEASON_WINTER ||
-                        sceneSeason === SEASON_FUTURE,
+                    isShown: getIsShownCloud({
+                        season: SEASON_WINTER,
+                        sceneSeason,
+                        isRaining,
+                    }),
                 }}>
                 {cloudWinter}
+            </Cloud>
+            <Cloud
+                {...{
+                    season: OVERRIDE_RAIN,
+                    isShown: getIsShownCloud({
+                        season: OVERRIDE_RAIN,
+                        sceneSeason,
+                        isRaining,
+                    }),
+                }}>
+                {cloudRain}
             </Cloud>
         </>
     )
