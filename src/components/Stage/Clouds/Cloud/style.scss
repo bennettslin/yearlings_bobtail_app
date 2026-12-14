@@ -1,7 +1,8 @@
 @import '../../../../scss/constants/transition';
 
 .Cloud {
-    fill: hsl(192, 17%, 87%, 0.4);
+    .cloudBack { fill: hsl(192, 22%, 77%, 0.15); }
+    .cloudFront { fill: hsl(192, 22%, 82%, 0.2); }
     top: -50%;
 
     // Unlike presences, clouds don't wait for transitions to enter.
@@ -11,10 +12,5 @@
     .Transition__shown
     & {
         top: 0;
-    }
-
-    // Temp, obviously.
-    svg {
-        transform: rotate(180deg);
     }
 }

@@ -14,7 +14,6 @@ export const SEASON_SPRING = 'spring'
 export const SEASON_SUMMER = 'summer'
 export const SEASON_AUTUMN = 'autumn'
 export const SEASON_WINTER = 'winter'
-export const OVERRIDE_RAIN = 'rain'
 
 export const SEASON_STAGE = TIME_STAGE
 export const SEASON_PAST = 'past'

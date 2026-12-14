@@ -1,5 +1,4 @@
 import {
-    OVERRIDE_RAIN,
     SEASON_AUTUMN,
     SEASON_FUTURE,
     SEASON_MAGIC,
@@ -15,25 +14,31 @@ export const getIsShownCloud = ({
     sceneSeason,
     isRaining,
 }) => (
-    season === OVERRIDE_RAIN && isRaining
-) || (
-    season === SEASON_SPRING && (
-        sceneSeason === SEASON_SPRING ||
-        sceneSeason === SEASON_MAGIC
-    )
-) || (
-    season === SEASON_SUMMER && (
-        sceneSeason === SEASON_SUMMER ||
-        sceneSeason === SEASON_PAST
-    )
-) || (
-    season === SEASON_AUTUMN && (
-        sceneSeason === SEASON_AUTUMN ||
-        sceneSeason === SEASON_PRESENT
-    )
-) || (
-    season === SEASON_WINTER && (
-        sceneSeason === SEASON_WINTER ||
-        sceneSeason === SEASON_FUTURE
+    isRaining ? (
+        // When raining, use winter clouds.
+        season === SEASON_WINTER && isRaining
+    ) : (
+        season === SEASON_SPRING && (
+            sceneSeason === SEASON_SPRING ||
+            sceneSeason === SEASON_PAST
+        )
+    ) || (
+        season === SEASON_SUMMER && (
+            sceneSeason === SEASON_SUMMER ||
+            sceneSeason === SEASON_PRESENT
+        )
+    ) || (
+        season === SEASON_AUTUMN && (
+            sceneSeason === SEASON_AUTUMN ||
+            sceneSeason === SEASON_FUTURE
+        )
+    ) || (
+        season === SEASON_WINTER && (
+            sceneSeason === SEASON_WINTER
+        )
+    ) || (
+        season === SEASON_MAGIC && (
+            sceneSeason === SEASON_MAGIC
+        )
     )
 )
