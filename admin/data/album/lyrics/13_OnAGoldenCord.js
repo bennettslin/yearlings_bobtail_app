@@ -14,7 +14,6 @@ import {
     OUTRO,
     IS_UNIT_DOT,
 } from '../../../../src/constants/lyrics'
-import { REVIEW } from '../../../containers/Annotations/constants/todos'
 
 export default {
     title: 'On a Golden Cord',
@@ -920,7 +919,6 @@ export default {
                     lyricRight: [
                         {
                             anchor: `leaked the bandage`,
-                            todo: REVIEW,
                             card: {
                                 description: `With our emotional bond now severed, Sita bled both metaphorically and literally: She'd begun to experiment with self-cutting to ease her depression.`,
                                 dotKeys: {
