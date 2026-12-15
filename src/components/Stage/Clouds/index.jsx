@@ -1,7 +1,12 @@
 import React from 'react'
 import Cloud from './Cloud'
 import { useSelector } from 'react-redux'
-import { mapIsRaining, mapSceneSkySeason } from '../../../redux/scene/selector'
+import cx from 'classnames'
+import {
+    mapIsRaining,
+    mapSceneSkySeason,
+    mapSceneSkyTime,
+} from '../../../redux/scene/selector'
 import cloudSpring from '../../../assets/svgs/theatre/cloudSpring'
 import cloudSummer from '../../../assets/svgs/theatre/cloudSummer'
 import cloudAutumn from '../../../assets/svgs/theatre/cloudAutumn'
@@ -15,14 +20,20 @@ import {
     SEASON_SUMMER,
     SEASON_WINTER,
 } from '../../../constants/scene/sky'
+import './style'
 
 const Clouds = () => {
     const
         sceneSeason = useSelector(mapSceneSkySeason),
+        sceneSkyTime = useSelector(mapSceneSkyTime),
         isRaining = useSelector(mapIsRaining)
 
     return (
-        <>
+        <div className={cx(
+            'Clouds',
+            'abF',
+            sceneSkyTime,
+        )}>
             <Cloud
                 {...{
                     season: SEASON_SPRING,
@@ -78,7 +89,7 @@ const Clouds = () => {
                 }}>
                 {cloudMagic}
             </Cloud>
-        </>
+        </div>
     )
 }
 

@@ -31,6 +31,7 @@ import {
     TIME_MORNING,
     TIME_NIGHT,
     TIME_NOON,
+    TIME_TWILIGHT,
 } from '../../../../src/constants/scene/sky'
 import {
     ANDREW,
@@ -293,7 +294,7 @@ export default [
             },
         },
         cubes: BEDROOM_MAGIC_KEY,
-        sky: { season: SEASON_MAGIC },
+        sky: { time: TIME_NIGHT, season: SEASON_MAGIC },
     },
     {
         unitIndex: 12,
@@ -331,7 +332,7 @@ export default [
             },
         },
         cubes: BEDROOM_FUTURE_KEY,
-        sky: { season: SEASON_FUTURE },
+        sky: { time: TIME_TWILIGHT, season: SEASON_FUTURE },
     },
     {
         unitIndex: 13,

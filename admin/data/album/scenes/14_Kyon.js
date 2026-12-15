@@ -24,6 +24,7 @@ import {
     TIME_MORNING,
     TIME_NIGHT,
     TIME_NOON,
+    TIME_TWILIGHT,
 } from '../../../../src/constants/scene/sky'
 import {
     LIZ,
@@ -428,6 +429,6 @@ export default [
             },
         },
         cubes: LIZ_COUCH_FUTURE_KEY,
-        sky: { season: SEASON_FUTURE },
+        sky: { time: TIME_TWILIGHT, season: SEASON_FUTURE },
     },
 ]

@@ -20,6 +20,7 @@ import {
     SEASON_PAST,
     SEASON_SPRING,
     TIME_AFTERNOON,
+    TIME_DAWN,
     TIME_MORNING,
     TIME_NOON,
     TIME_TWILIGHT,
@@ -278,6 +279,6 @@ export default [
             },
         },
         cubes: BATHROOM_PAST_KEY,
-        sky: { season: SEASON_PAST },
+        sky: { time: TIME_DAWN, season: SEASON_PAST },
     },
 ]

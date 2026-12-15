@@ -1,0 +1,14 @@
+@import '../../../scss/constants/transition';
+
+.Clouds {
+    opacity: 0;
+    transition: opacity $transitionDuration__slower;
+
+    &.night, &.nightTaiwan { opacity: 0.1; }
+    &.twilight, &.twilightTaiwan { opacity: 0.15; }
+    &.evening { opacity: 0.2; }
+    &.dawn { opacity: 0.3; }
+    &.morning { opacity: 0.4; }
+    &.afternoon { opacity: 0.4; }
+    &.noon { opacity: 0.5; }
+}

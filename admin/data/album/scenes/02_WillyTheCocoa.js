@@ -353,7 +353,7 @@ export default [
             },
         },
         cubes: CHANGELING_MAGIC_KEY,
-        sky: { season: SEASON_MAGIC },
+        sky: { time: TIME_NIGHT, season: SEASON_MAGIC },
 
     },
 ]
