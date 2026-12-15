@@ -22,6 +22,5 @@
 }
 
 .taiwanHaze {
-    stroke: none;
-    .haze { fill: hsla(195, 83%, 88%, 0.5); }
+    .haze { fill: hsla(195, 83%, 88%, 0.5); stroke: none; }
 }

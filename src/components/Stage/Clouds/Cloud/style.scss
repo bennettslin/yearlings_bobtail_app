@@ -1,8 +1,8 @@
 @import '../../../../scss/constants/transition';
 
 .Cloud {
-    .cloudBack { fill: hsl(192, 22%, 77%, 0.15); }
-    .cloudFront { fill: hsl(192, 22%, 82%, 0.2); }
+    .cloudBack { fill: hsl(192, 22%, 77%, 0.35); }
+    .cloudFront { fill: hsl(192, 22%, 82%, 0.5); }
     top: -50%;
 
     // Unlike presences, clouds don't wait for transitions to enter.
