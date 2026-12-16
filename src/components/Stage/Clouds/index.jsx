@@ -27,11 +27,15 @@ const Clouds = () => {
         isRaining = useSelector(mapIsRaining)
 
     return (
-        <div className={cx(
-            'Clouds',
-            'abF',
-            sceneSkyTime,
-        )}>
+        <div
+            {...{
+                className: cx(
+                    'Clouds',
+                    'abF',
+                    sceneSkyTime,
+                ),
+            }}
+        >
             <Cloud
                 {...{
                     season: SEASON_SPRING,

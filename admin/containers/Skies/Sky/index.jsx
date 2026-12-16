@@ -1,6 +1,7 @@
 import React from 'react'
 import PropTypes from 'prop-types'
 import cx from 'classnames'
+import Cloud from '../Cloud'
 import { TIME_STAGE } from '../../../../src/constants/scene/sky'
 
 const AdminSky = ({
@@ -8,7 +9,13 @@ const AdminSky = ({
     sceneSeason,
 
 }) => (
-    <div {...{ className: 'AdminSky' }}>
+    <div
+        {...{
+            className: cx(
+                'AdminSky',
+            ),
+        }}
+    >
         <div
             {...{
                 className: cx(
@@ -53,6 +60,7 @@ const AdminSky = ({
                 ),
             }}
         />
+        <Cloud {...{ time: sceneSkyTime, season: sceneSeason }} />
         <div
             {...{
                 className: cx(

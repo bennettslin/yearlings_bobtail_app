@@ -50,8 +50,8 @@ const Skies = () => {
                 <Sky {...{ sceneSeason: SEASON_PAST }} />
                 <Sky {...{ sceneSeason: SEASON_PRESENT }} />
                 <Sky {...{ sceneSeason: SEASON_FUTURE }} />
-                <Sky {...{ sceneSkyTime: TIME_TWILIGHT_TAIWAN, sceneSeason: SEASON_AUTUMN }} />
-                <Sky {...{ sceneSkyTime: TIME_NIGHT_TAIWAN, sceneSeason: SEASON_AUTUMN }} />
+                <Sky {...{ sceneSkyTime: TIME_TWILIGHT_TAIWAN, sceneSeason: SEASON_SUMMER }} />
+                <Sky {...{ sceneSkyTime: TIME_NIGHT_TAIWAN, sceneSeason: SEASON_SUMMER }} />
             </div>
             <div className={cx(
                 'SkyDay',
