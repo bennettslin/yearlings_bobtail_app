@@ -294,7 +294,7 @@ export default [
             },
         },
         cubes: BEDROOM_MAGIC_KEY,
-        sky: { time: TIME_NIGHT, season: SEASON_MAGIC },
+        sky: { season: SEASON_MAGIC },
     },
     {
         unitIndex: 12,

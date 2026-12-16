@@ -11,11 +11,9 @@ import cloudSpring from '../../../assets/svgs/theatre/cloudSpring'
 import cloudSummer from '../../../assets/svgs/theatre/cloudSummer'
 import cloudAutumn from '../../../assets/svgs/theatre/cloudAutumn'
 import cloudWinter from '../../../assets/svgs/theatre/cloudWinter'
-import cloudMagic from '../../../assets/svgs/theatre/cloudMagic'
 import { getIsShownCloud } from './helper'
 import {
     SEASON_AUTUMN,
-    SEASON_MAGIC,
     SEASON_SPRING,
     SEASON_SUMMER,
     SEASON_WINTER,
@@ -77,17 +75,6 @@ const Clouds = () => {
                     }),
                 }}>
                 {cloudWinter}
-            </Cloud>
-            <Cloud
-                {...{
-                    season: SEASON_MAGIC,
-                    isShown: getIsShownCloud({
-                        season: SEASON_MAGIC,
-                        sceneSeason,
-                        isRaining,
-                    }),
-                }}>
-                {cloudMagic}
             </Cloud>
         </div>
     )

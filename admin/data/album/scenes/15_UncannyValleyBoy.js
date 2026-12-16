@@ -202,7 +202,7 @@ export default [
             },
         },
         cubes: BASEMENT_BED_MAGIC_KEY,
-        sky: { time: TIME_NIGHT, season: SEASON_MAGIC },
+        sky: { season: SEASON_MAGIC },
     },
     {
         unitIndex: 5,
@@ -393,6 +393,6 @@ export default [
             },
         },
         cubes: BASEMENT_BED_MAGIC_KEY,
-        sky: { time: TIME_NIGHT, season: SEASON_MAGIC },
+        sky: { season: SEASON_MAGIC },
     },
 ]
