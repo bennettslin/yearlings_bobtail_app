@@ -21,6 +21,7 @@ import {
     SEASON_OCEAN_TOP,
     SEASON_OCEAN_SIDE,
     SEASON_THOUGHT,
+    TIME_NIGHT,
 } from '../../../src/constants/scene/sky'
 import './style'
 
@@ -52,14 +53,15 @@ const Skies = () => {
                 <Sky {...{ sceneSeason: SEASON_FUTURE }} />
                 <Sky {...{ sceneSkyTime: TIME_TWILIGHT_TAIWAN, sceneSeason: SEASON_SUMMER }} />
                 <Sky {...{ sceneSkyTime: TIME_NIGHT_TAIWAN, sceneSeason: SEASON_SUMMER }} />
+                <Sky isRaining {...{ sceneSkyTime: TIME_NIGHT, sceneSeason: SEASON_WINTER }} />
             </div>
             <div className={cx(
                 'SkyDay',
                 'fCC',
             )}>
-                <Sky {...{ sceneSeason: SEASON_STAGE }} />
                 <Sky {...{ sceneSeason: SEASON_OCEAN_TOP }} />
                 <Sky {...{ sceneSeason: SEASON_OCEAN_SIDE }} />
+                <Sky {...{ sceneSeason: SEASON_STAGE }} />
                 <Sky {...{ sceneSeason: SEASON_LOVE }} />
                 <Sky {...{ sceneSeason: SEASON_THOUGHT }} />
                 <Sky {...{ sceneSeason: SEASON_MAGIC }} />

@@ -3,10 +3,12 @@ import PropTypes from 'prop-types'
 import cx from 'classnames'
 import Cloud from '../Cloud'
 import { TIME_STAGE } from '../../../../src/constants/scene/sky'
+import Rain from '../../../../src/components/Stage/Rain'
 
 const AdminSky = ({
     sceneSkyTime = TIME_STAGE,
     sceneSeason,
+    isRaining = false,
 
 }) => (
     <div
@@ -61,6 +63,9 @@ const AdminSky = ({
             }}
         />
         <Cloud {...{ time: sceneSkyTime, season: sceneSeason }} />
+        {isRaining && (
+            <Rain isRaining {...{ stageWidth: 200, stageHeight: 150 }} />
+        )}
         <div
             {...{
                 className: cx(
@@ -70,7 +75,7 @@ const AdminSky = ({
                 ),
             }}
         >
-            <div>{`${sceneSkyTime} | ${sceneSeason}`}</div>
+            <div>{`${sceneSkyTime === TIME_STAGE ? '' : `${sceneSkyTime} | `}${isRaining ? 'rain' : sceneSeason}`}</div>
         </div>
     </div>
 )
@@ -78,6 +83,7 @@ const AdminSky = ({
 AdminSky.propTypes = {
     sceneSkyTime: PropTypes.string,
     sceneSeason: PropTypes.string.isRequired,
+    isRaining: PropTypes.bool,
 }
 
 export default AdminSky

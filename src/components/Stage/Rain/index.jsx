@@ -1,19 +1,16 @@
 // The scene sky.
 import React, { useEffect, useRef } from 'react'
-import { useSelector } from 'react-redux'
 import PropTypes from 'prop-types'
 import cx from 'classnames'
-import { mapIsRaining } from '../../../redux/scene/selector'
 import {
     redrawRain,
     resetLayers,
 } from './helper'
 
-const Rain = ({ stageWidth, stageHeight }) => {
+const Rain = ({ stageWidth, stageHeight, isRaining = false }) => {
     const
         canvasElement = useRef(),
-        animationRef = useRef(),
-        isRaining = useSelector(mapIsRaining)
+        animationRef = useRef()
 
     animationRef.current = isRaining
 
@@ -45,6 +42,7 @@ Rain.propTypes = {
     style: PropTypes.object,
     stageWidth: PropTypes.number,
     stageHeight: PropTypes.number,
+    isRaining: PropTypes.bool,
 }
 
 export default Rain
