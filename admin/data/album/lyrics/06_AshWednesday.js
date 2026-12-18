@@ -302,7 +302,7 @@ export default {
                             todo: REVIEW,
                             card: {
                                 description: [
-                                    `Up till then, I'd thought of songwriting as solely a matter of composing the best melodies and chords, set to lyrics mostly of the nonsensical variety— in the manner of '90s alternative bands like`,
+                                    `Up till then, I'd thought of songwriting as solely a matter of composing the best melodies and chords, set to lyrics of the mostly nonsensical variety— in the manner of '90s alternative bands like`,
                                     {
                                         anchor: `Stone Temple Pilots`,
                                         wiki: `Stone_Temple_Pilots`,
