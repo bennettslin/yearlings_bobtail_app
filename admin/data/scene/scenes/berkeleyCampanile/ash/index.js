@@ -16,6 +16,7 @@ export default {
         [PUZZLED]: {
             yIndex: 3,
             xPosition: 7,
+            zOffset: -0.05,
         },
     },
 }

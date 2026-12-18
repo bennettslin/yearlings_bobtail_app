@@ -6,6 +6,7 @@ export default {
         [PONDERING]: {
             yIndex: 3,
             xPosition: 7.6,
+            zOffset: -0.05,
         },
     },
 }
