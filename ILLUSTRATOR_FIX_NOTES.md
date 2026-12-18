@@ -1,10 +1,6 @@
-# General fixes
-* Make Catherine puzzled foot perspective more realistic
-
 ## General consideration
 * Make constellation and sketch eyes more expressive, like other bubbles
 * Reconsider pharmacy scene cel?
-* Uncanny Valley backgrounds
 
 # Face fixes
 
