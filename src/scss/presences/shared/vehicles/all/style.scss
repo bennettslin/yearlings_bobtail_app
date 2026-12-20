@@ -1,5 +1,5 @@
 .allVehicles#{$suffix} {
-    .hubcapReflection { fill: hsl(240, 18%, 90%); stroke: none; }
+    .hubcapReflection__noStroke { fill: hsl(240, 18%, 90%); }
     .brakeLight { fill: hsl(0, 55%, 55%); }
     .turnLight { fill: hsl(25, 60%, 50%); }
     .headLightDark { fill: hsl(56, 11%, 63%); }
@@ -8,7 +8,7 @@
 
     .nightTime
     &.nightTime#{$suffix} {
-        .hubcapReflection { fill: hsl(240, 13%, 70%); }
+        .hubcapReflection__noStroke { fill: hsl(240, 13%, 70%); }
         .brakeLight { fill: hsl(0, 35%, 45%); }
         .turnLight { fill: hsl(25, 40%, 40%); }
         .headLight { fill: hsl(57, 11%, 51%); }
