@@ -3,6 +3,10 @@ import cx from 'classnames'
 import Sky from './Sky'
 import SkyDay from './SkyDay'
 import {
+    TIME_TWILIGHT,
+    TIME_DAWN,
+    TIME_NOON,
+    TIME_NIGHT,
     TIME_TWILIGHT_TAIWAN,
     TIME_NIGHT_TAIWAN,
 
@@ -21,7 +25,6 @@ import {
     SEASON_OCEAN_TOP,
     SEASON_OCEAN_SIDE,
     SEASON_THOUGHT,
-    TIME_NIGHT,
 } from '../../../src/constants/scene/sky'
 import './style'
 
@@ -48,9 +51,9 @@ const Skies = () => {
                 'SkyDay',
                 'fCC',
             )}>
-                <Sky {...{ sceneSeason: SEASON_PAST }} />
-                <Sky {...{ sceneSeason: SEASON_PRESENT }} />
-                <Sky {...{ sceneSeason: SEASON_FUTURE }} />
+                <Sky {...{ sceneSkyTime: TIME_DAWN, sceneSeason: SEASON_PAST }} />
+                <Sky {...{ sceneSkyTime: TIME_NOON, sceneSeason: SEASON_PRESENT }} />
+                <Sky {...{ sceneSkyTime: TIME_TWILIGHT, sceneSeason: SEASON_FUTURE }} />
                 <Sky {...{ sceneSkyTime: TIME_TWILIGHT_TAIWAN, sceneSeason: SEASON_SUMMER }} />
                 <Sky {...{ sceneSkyTime: TIME_NIGHT_TAIWAN, sceneSeason: SEASON_SUMMER }} />
                 <Sky isRaining {...{ sceneSkyTime: TIME_NIGHT, sceneSeason: SEASON_WINTER }} />

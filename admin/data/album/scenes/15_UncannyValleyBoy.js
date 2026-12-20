@@ -23,10 +23,7 @@ import {
     SEASON_MAGIC,
     SEASON_PAST,
     SEASON_PRESENT,
-    TIME_DAWN,
     TIME_NIGHT,
-    TIME_NOON,
-    TIME_TWILIGHT,
 } from '../../../../src/constants/scene/sky'
 import {
     BENNETT,
@@ -241,7 +238,7 @@ export default [
             },
         },
         cubes: SNOWGLOBES_PAST_KEY,
-        sky: { time: TIME_DAWN, season: SEASON_PAST },
+        sky: { season: SEASON_PAST },
     },
     {
         unitIndex: 8,
@@ -292,7 +289,7 @@ export default [
             },
         },
         cubes: SNOWGLOBES_PRESENT_KEY,
-        sky: { time: TIME_NOON, season: SEASON_PRESENT },
+        sky: { season: SEASON_PRESENT },
     },
     {
         unitIndex: 11,
@@ -348,7 +345,7 @@ export default [
             },
         },
         cubes: SNOWGLOBES_FUTURE_KEY,
-        sky: { time: TIME_TWILIGHT, season: SEASON_FUTURE },
+        sky: { season: SEASON_FUTURE },
     },
     {
         unitIndex: 15,

@@ -16,7 +16,6 @@ import {
 import {
     SEASON_PRESENT,
     SEASON_THOUGHT,
-    TIME_NOON,
 } from '../../../../src/constants/scene/sky'
 import {
     ANDREW,
@@ -116,7 +115,7 @@ export default [
             },
         },
         cubes: PUPPET_SHOW_KEY,
-        sky: { time: TIME_NOON, season: SEASON_PRESENT },
+        sky: { season: SEASON_PRESENT },
     },
     {
         unitIndex: 4,
@@ -148,7 +147,7 @@ export default [
             },
         },
         cubes: PUPPET_SHOW_KEY,
-        sky: { time: TIME_NOON, season: SEASON_PRESENT },
+        sky: { season: SEASON_PRESENT },
     },
     {
         unitIndex: 6,
@@ -258,6 +257,6 @@ export default [
             },
         },
         cubes: PUPPET_SHOW_KEY,
-        sky: { time: TIME_NOON, season: SEASON_PRESENT },
+        sky: { season: SEASON_PRESENT },
     },
 ]

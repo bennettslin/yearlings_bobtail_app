@@ -1,6 +1,13 @@
 import { albumScenes } from '../scenes'
-
-import { TIME_STAGE } from '../../../../src/constants/scene/sky'
+import {
+    TIME_STAGE,
+    TIME_TWILIGHT,
+    TIME_DAWN,
+    TIME_NOON,
+    SEASON_PAST,
+    SEASON_PRESENT,
+    SEASON_FUTURE,
+} from '../../../../src/constants/scene/sky'
 import { getFloatToHundredth } from '../../../../src/helpers/general'
 
 const _addDurationsToSceneConfigs = ({
@@ -70,6 +77,18 @@ export const _addVerseSceneIndices = ({
     song.verseSceneIndices = verseSceneIndices
 }
 
+const getTimeForSeason = (season, time) => {
+    switch (season) {
+        case SEASON_PAST:
+            return TIME_DAWN
+        case SEASON_PRESENT:
+            return TIME_NOON
+        case SEASON_FUTURE:
+            return TIME_TWILIGHT
+    }
+    return time
+}
+
 export const addScenes = (songIndex, song) => {
     const
         scenes = albumScenes[songIndex],
@@ -82,7 +101,9 @@ export const addScenes = (songIndex, song) => {
     scenes.forEach(scene => {
         sceneCubesKeys.push(scene.cubes)
         sceneLayersList.push(scene.layers)
-        sceneSkyTimes.push(scene.sky.time || TIME_STAGE)
+        sceneSkyTimes.push(
+            getTimeForSeason(scene.sky.season, scene.sky.time) || TIME_STAGE,
+        )
         sceneSkySeasons.push(scene.sky.season)
         sceneSkyRains.push(scene.sky.rain || false)
     })
