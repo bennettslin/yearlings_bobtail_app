@@ -1,0 +1,29 @@
+@import '../../../scss/constants/hue';
+@import '../../../scss/constants/transition';
+
+.Aurora {
+    opacity: 0;
+
+    transition:
+        opacity $transitionDuration__slower;
+
+    .Transition__shown
+    & {
+        opacity: 0.75;
+    }
+}
+
+$height__aurora: 20px;
+$distance__aurora: 25px;
+
+.aurora__noStroke {
+    fill: hsla($HUE_MAGIC, 60%, 50%, 0.05);
+    stroke: hsla($HUE_MAGIC, 60%, 50%, 0.05);
+    stroke-width: $height__aurora;
+    filter:
+        blur(12px)
+        drop-shadow(0 $distance__aurora * -2 $height__aurora hsl($HUE_MAGIC - 50, 100%, 50%))
+        drop-shadow(0 $distance__aurora * -1 $height__aurora hsl($HUE_MAGIC - 25, 100%, 50%))
+        drop-shadow(0 $distance__aurora $height__aurora hsl($HUE_MAGIC + 25, 100%, 50%))
+        drop-shadow(0 $distance__aurora * 2 $height__aurora hsl($HUE_MAGIC + 50, 100%, 50%));
+}

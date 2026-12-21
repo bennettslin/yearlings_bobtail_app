@@ -1,6 +1,7 @@
 import React, { useEffect, Fragment } from 'react'
 import cx from 'classnames'
 import { useDispatch, useSelector } from 'react-redux'
+import Transition from 'react-transition-group/Transition'
 import Cubes from '../Cubes'
 import Presences from '../Presences'
 import { updateEntranceStore } from '../../redux/entrance/action'
@@ -8,7 +9,6 @@ import { mapIsSongChangeDone, mapIsSceneChangeDone } from '../../redux/entrance/
 import {
     mapIsAutumnSeason, mapIsDarkRoomDefaultScene, mapIsDarkRoomExtraScene, mapIsDimRoomScene, mapIsEveningTime, mapIsFutureSeason, mapIsMagicSeason, mapIsNightTime, mapIsPastSeason, mapIsWinterSeason,
 } from '../../redux/scene/selector'
-import Transition from 'react-transition-group/Transition'
 import { CUBE_Y_INDICES } from '../../constants/cubeIndex'
 import { CURTAINS_ENTERED_AFTER_SONG_CHANGE_DONE_DURATION } from '../../constants/entrance'
 
