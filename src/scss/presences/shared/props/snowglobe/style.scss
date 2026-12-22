@@ -1,7 +1,8 @@
-.snowglobe {fill: hsla(240, 100%, 94%, 0.7); stroke: none; }
-.snowglobeClear {fill: hsla(240, 100%, 94%, 0.5); stroke: none; }
-.snowglobeClearer {fill: hsla(240, 100%, 94%, 0.3); stroke: none; }
-.snowglobeClearest { fill: hsla(240, 100%, 94%, 0.1); stroke: none; }
+[class^=globeGlass] { stroke: none }
+.globeGlass {fill: hsla(240, 100%, 94%, 0.7); }
+.globeGlassClear {fill: hsla(240, 100%, 94%, 0.5); }
+.globeGlassClearer {fill: hsla(240, 100%, 94%, 0.3); }
+.globeGlassClearest { fill: hsla(240, 100%, 94%, 0.1); }
 
 .snowSide { fill: hsl($HUE_SNOW, 30%, 77%); }
 .snowTop { fill: hsl($HUE_SNOW, 30%, 87%); }
