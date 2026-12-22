@@ -13,17 +13,17 @@
     }
 }
 
-$height__aurora: 20px;
-$distance__aurora: 25px;
+$height__aurora: 15px;
+$distance__aurora: 20px;
 
 .aurora__noStroke {
-    fill: hsla($HUE_MAGIC, 60%, 50%, 0.05);
-    stroke: hsla($HUE_MAGIC, 60%, 50%, 0.05);
+    fill: hsla($HUE_MAGIC, 60%, 50%, 0.06);
+    stroke: hsla($HUE_MAGIC, 60%, 50%, 0.06);
     stroke-width: $height__aurora;
     filter:
         blur(12px)
-        drop-shadow(0 $distance__aurora * -2 $height__aurora hsl($HUE_MAGIC - 50, 100%, 50%))
-        drop-shadow(0 $distance__aurora * -1 $height__aurora hsl($HUE_MAGIC - 25, 100%, 50%))
-        drop-shadow(0 $distance__aurora $height__aurora hsl($HUE_MAGIC + 25, 100%, 50%))
-        drop-shadow(0 $distance__aurora * 2 $height__aurora hsl($HUE_MAGIC + 50, 100%, 50%));
+        drop-shadow(0 $distance__aurora * -2 $height__aurora hsl($HUE_MAGIC - 50, 100%, 40%))
+        drop-shadow(0 $distance__aurora * -1 $height__aurora hsl($HUE_MAGIC - 25, 100%, 60%))
+        drop-shadow(0 $distance__aurora $height__aurora hsl($HUE_MAGIC + 25, 100%, 60%))
+        drop-shadow(0 $distance__aurora * 2 $height__aurora hsl($HUE_MAGIC + 50, 100%, 40%));
 }
