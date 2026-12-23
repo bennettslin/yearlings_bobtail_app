@@ -18,8 +18,6 @@
 }
 
 .gradientMask__lyricScroll {
-
-    /** Gradient mask does not work in IE or Edge. */
     $gradient__lyric__expandable: linear-gradient(
         to bottom,
         rgba(0, 0, 0, 0),
