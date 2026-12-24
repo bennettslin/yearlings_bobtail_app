@@ -307,12 +307,7 @@ export default {
                                         anchor: `Stone Temple Pilots`,
                                         wiki: `Stone_Temple_Pilots`,
                                     },
-                                    `. But Catherine prized songs for their lyrics`,
-                                    {
-                                        isEmphasis: true,
-                                        lyric: `alone`,
-                                    },
-                                    `… and thus was never impressed by any of mine that I played for her.`,
+                                    `. But Catherine appreciated songs for their lyrics alone, and thus wasn't impressed by any of mine that I played for her.`,
                                 ],
                                 dotKeys: {
                                     [BACKSTORY]: true,
