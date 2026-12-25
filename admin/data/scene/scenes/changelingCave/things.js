@@ -29,7 +29,7 @@ export default {
     [PANEL]: {
         [CAVE_SHADOWS]: {
             yIndex: 2,
-            xPosition: 5.9,
+            xPosition: 6.1,
         },
         [STALACTITES]: {
             yIndex: 5,
