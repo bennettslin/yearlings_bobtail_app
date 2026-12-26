@@ -53,7 +53,8 @@ import shadowMongol from '../../../../assets/svgs/panels/shadowMongol'
 import shadowVikingFar from '../../../../assets/svgs/panels/shadowVikingFar'
 import shadowVikingNear from '../../../../assets/svgs/panels/shadowVikingNear'
 import snowglobe from '../../../../assets/svgs/panels/snowglobe'
-import stalactites from '../../../../assets/svgs/panels/stalactites'
+import stalactitesLeft from '../../../../assets/svgs/panels/stalactitesLeft'
+import stalactitesRight from '../../../../assets/svgs/panels/stalactitesRight'
 import taiwanBridge from '../../../../assets/svgs/panels/taiwanBridge'
 import taiwanHaze from '../../../../assets/svgs/panels/taiwanHaze'
 import trollShadowFar from '../../../../assets/svgs/panels/trollShadowFar'
@@ -131,7 +132,8 @@ import {
     SNOWGLOBE_PRESENT__LIZ,
     SNOWGLOBE_FUTURE__LIZ,
     SNOWGLOBE_PAST,
-    STALACTITES,
+    STALACTITES_LEFT,
+    STALACTITES_RIGHT,
     TAIWAN_BRIDGE,
     TAIWAN_HAZE__CLOUD,
     TAIWAN_HAZE__FOG,
@@ -233,7 +235,8 @@ export default {
     [SNOWGLOBE_PRESENT__LIZ]: snowglobe,
     [SNOWGLOBE_FUTURE__LIZ]: snowglobe,
     [SNOWGLOBE_PAST]: snowglobe,
-    [STALACTITES]: stalactites,
+    [STALACTITES_LEFT]: stalactitesLeft,
+    [STALACTITES_RIGHT]: stalactitesRight,
     [TAIWAN_BRIDGE]: taiwanBridge,
     [TAIWAN_HAZE__CLOUD]: taiwanHaze,
     [TAIWAN_HAZE__FOG]: taiwanHaze,

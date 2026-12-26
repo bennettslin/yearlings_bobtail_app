@@ -7,10 +7,11 @@ import { CAMPFIRE } from '../../../../../src/constants/scene/things/cutouts'
 import { FAMILY_HOUSE } from '../../../../../src/constants/scene/things/flats'
 import {
     CAVE_SHADOWS,
-    STALACTITES,
+    STALACTITES_LEFT,
     TROLL_SHADOW_LEFT,
     TROLL_SHADOW_RIGHT,
     TROLL_SHADOW_FAR,
+    STALACTITES_RIGHT,
 } from '../../../../../src/constants/scene/things/panels'
 
 export default {
@@ -31,9 +32,14 @@ export default {
             yIndex: 2,
             xPosition: 6.1,
         },
-        [STALACTITES]: {
+        [STALACTITES_LEFT]: {
             yIndex: 5,
             xPosition: 2,
+            zOffset: 6,
+        },
+        [STALACTITES_RIGHT]: {
+            yIndex: 5,
+            xPosition: 10,
             zOffset: 6,
         },
         [TROLL_SHADOW_LEFT]: {
