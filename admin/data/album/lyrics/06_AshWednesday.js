@@ -112,7 +112,7 @@ export default {
                             anchor: `bookless room`,
                             todo: REVIEW,
                             card: {
-                                description: `When Catherine visited my apartment for the first time, she glanced around and remarked that she didn't see any books. "I don't read," I joked— though it was partly in truth. As a child, I tried my best to keep up with my sister, who was a voracious bookworm. But once she left for college, my reading habit fell by the wayside.`,
+                                description: `When Catherine visited my apartment for the first time, she glanced around and remarked that she didn't see any books. "I don't read," I joked— though it was partly in truth. As children, my sister was a voracious bookworm, so I did my best to keep up with her. But I never developed a habit on my own, so once she left for college, I stopped reading completely.`,
                                 dotKeys: {
                                     [BACKSTORY]: true,
                                 },
