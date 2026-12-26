@@ -30,7 +30,7 @@ export default {
     [PANEL]: {
         [CAVE_SHADOWS]: {
             yIndex: 2,
-            xPosition: 6.1,
+            xPosition: 5.9,
         },
         [STALACTITES_LEFT]: {
             yIndex: 5,
@@ -39,12 +39,12 @@ export default {
         },
         [STALACTITES_RIGHT]: {
             yIndex: 5,
-            xPosition: 10,
-            zOffset: 6,
+            xPosition: 10.2,
+            zOffset: 6.5,
         },
         [TROLL_SHADOW_LEFT]: {
             yIndex: 5,
-            xPosition: 1,
+            xPosition: 0.9,
         },
         [TROLL_SHADOW_RIGHT]: {
             yIndex: 5,
