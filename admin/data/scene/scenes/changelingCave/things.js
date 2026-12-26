@@ -39,8 +39,8 @@ export default {
         },
         [STALACTITES_RIGHT]: {
             yIndex: 5,
-            xPosition: 10.2,
-            zOffset: 6.5,
+            xPosition: 10.3,
+            zOffset: 6.25,
         },
         [TROLL_SHADOW_LEFT]: {
             yIndex: 5,
