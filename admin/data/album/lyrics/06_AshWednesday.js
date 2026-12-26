@@ -112,14 +112,7 @@ export default {
                             anchor: `bookless room`,
                             todo: REVIEW,
                             card: {
-                                description: [
-                                    `When Catherine visited my apartment for the first time, she glanced around and remarked that she didn't see any books. "I don't read," I joked— though it was partly in truth. As children, my sister was the voracious bookworm and aspiring writer, so I set myself apart by taking up hobbies that`,
-                                    {
-                                        isEmphasis: true,
-                                        lyric: `didn't`,
-                                    },
-                                    `involve words, like music and illustration.`,
-                                ],
+                                description: `When Catherine visited my apartment for the first time, she glanced around and remarked that she didn't see any books. "I don't read," I joked— though it was partly in truth. As a child, I tried my best to keep up with my sister, who was a voracious bookworm. But once she left for college, my reading habit fell by the wayside.`,
                                 dotKeys: {
                                     [BACKSTORY]: true,
                                 },
@@ -299,7 +292,6 @@ export default {
                         `I purge, with a`,
                         {
                             anchor: `dirge she'd deride`,
-                            todo: REVIEW,
                             card: {
                                 description: [
                                     `Up till then, I'd thought of songwriting as solely a matter of composing the best melodies and chords, set to lyrics of the mostly nonsensical variety— in the manner of '90s alternative bands like`,
