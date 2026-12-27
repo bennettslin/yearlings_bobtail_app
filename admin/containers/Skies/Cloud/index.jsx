@@ -6,7 +6,6 @@ import cloudSpring from '../../../../src/assets/svgs/theatre/cloudSpring'
 import cloudSummer from '../../../../src/assets/svgs/theatre/cloudSummer'
 import cloudAutumn from '../../../../src/assets/svgs/theatre/cloudAutumn'
 import cloudWinter from '../../../../src/assets/svgs/theatre/cloudWinter'
-import cloudThought from '../../../../src/assets/svgs/theatre/cloudThought'
 import {
     SEASON_AUTUMN,
     SEASON_FUTURE,
@@ -14,7 +13,6 @@ import {
     SEASON_PRESENT,
     SEASON_SPRING,
     SEASON_SUMMER,
-    SEASON_THOUGHT,
     SEASON_WINTER,
 } from '../../../../src/constants/scene/sky'
 import './style'
@@ -29,8 +27,6 @@ const Cloud = ({ time, season }) => {
         child = cloudAutumn
     } else if (season === SEASON_WINTER) {
         child = cloudWinter
-    } else if (season === SEASON_THOUGHT) {
-        child = cloudThought
     }
 
     return child ? (
@@ -41,7 +37,6 @@ const Cloud = ({ time, season }) => {
                     'Clouds',
                     'abF',
                     time,
-                    season,
                 ),
             }}
         >

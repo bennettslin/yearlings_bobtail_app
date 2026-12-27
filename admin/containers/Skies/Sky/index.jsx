@@ -2,9 +2,10 @@ import React from 'react'
 import PropTypes from 'prop-types'
 import cx from 'classnames'
 import Aurora from '../Aurora'
+import Thought from '../Thought'
 import Cloud from '../Cloud'
-import { TIME_STAGE } from '../../../../src/constants/scene/sky'
 import Rain from '../../../../src/components/Stage/Rain'
+import { TIME_STAGE } from '../../../../src/constants/scene/sky'
 
 const AdminSky = ({
     sceneSkyTime = TIME_STAGE,
@@ -65,6 +66,7 @@ const AdminSky = ({
         />
         <Cloud {...{ time: sceneSkyTime, season: sceneSeason }} />
         <Aurora {...{ season: sceneSeason }} />
+        <Thought {...{ season: sceneSeason }} />
         {isRaining && (
             <Rain isRaining {...{ stageWidth: 200, stageHeight: 150 }} />
         )}
