@@ -31,8 +31,7 @@
 .cloudNearCirrus {
     $gradient__cloud__cirrus: linear-gradient(
         to bottom,
-        black 0%,
-        black 50%,
+        rgba(0, 0, 0, 0.5) 0%,
         rgba(0, 0, 0, 0.1) 100%
     );
 
