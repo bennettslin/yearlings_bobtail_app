@@ -11,11 +11,13 @@ import cloudSpring from '../../../assets/svgs/theatre/cloudSpring'
 import cloudSummer from '../../../assets/svgs/theatre/cloudSummer'
 import cloudAutumn from '../../../assets/svgs/theatre/cloudAutumn'
 import cloudWinter from '../../../assets/svgs/theatre/cloudWinter'
+import cloudThought from '../../../assets/svgs/theatre/cloudThought'
 import { getIsShownCloud } from './helper'
 import {
     SEASON_AUTUMN,
     SEASON_SPRING,
     SEASON_SUMMER,
+    SEASON_THOUGHT,
     SEASON_WINTER,
 } from '../../../constants/scene/sky'
 import './style'
@@ -33,6 +35,7 @@ const Clouds = () => {
                     'Clouds',
                     'abF',
                     sceneSkyTime,
+                    sceneSeason,
                 ),
             }}
         >
@@ -79,6 +82,17 @@ const Clouds = () => {
                     }),
                 }}>
                 {cloudWinter}
+            </Cloud>
+            <Cloud
+                {...{
+                    season: SEASON_THOUGHT,
+                    isShown: getIsShownCloud({
+                        season: SEASON_THOUGHT,
+                        sceneSeason,
+                        isRaining,
+                    }),
+                }}>
+                {cloudThought}
             </Cloud>
         </div>
     )

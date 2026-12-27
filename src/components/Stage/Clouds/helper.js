@@ -1,11 +1,11 @@
 import {
     SEASON_AUTUMN,
     SEASON_FUTURE,
-    SEASON_MAGIC,
     SEASON_PAST,
     SEASON_PRESENT,
     SEASON_SPRING,
     SEASON_SUMMER,
+    SEASON_THOUGHT,
     SEASON_WINTER,
 } from '../../../constants/scene/sky'
 
@@ -37,8 +37,8 @@ export const getIsShownCloud = ({
             sceneSeason === SEASON_WINTER
         )
     ) || (
-        season === SEASON_MAGIC && (
-            sceneSeason === SEASON_MAGIC
+        season === SEASON_THOUGHT && (
+            sceneSeason === SEASON_THOUGHT
         )
     )
 )
