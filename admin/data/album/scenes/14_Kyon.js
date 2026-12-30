@@ -18,6 +18,7 @@ import {
 import {
     SEASON_AUTUMN,
     SEASON_FUTURE,
+    SEASON_SPRING,
     TIME_AFTERNOON,
     TIME_DAWN,
     TIME_EVENING,
@@ -118,7 +119,7 @@ export default [
             },
         },
         cubes: LIZ_COUCH_KEY,
-        sky: { time: TIME_DAWN, season: SEASON_AUTUMN },
+        sky: { time: TIME_DAWN, season: SEASON_AUTUMN, cloud: SEASON_SPRING },
     },
     {
         unitIndex: 2,
@@ -150,7 +151,7 @@ export default [
             },
         },
         cubes: LIZ_COUCH_KEY,
-        sky: { time: TIME_MORNING, season: SEASON_AUTUMN },
+        sky: { time: TIME_MORNING, season: SEASON_AUTUMN, cloud: SEASON_SPRING },
     },
     {
         unitIndex: 4,
@@ -195,7 +196,7 @@ export default [
             },
         },
         cubes: LIZ_COUCH_KEY,
-        sky: { time: TIME_NOON, season: SEASON_AUTUMN },
+        sky: { time: TIME_NOON, season: SEASON_AUTUMN, cloud: SEASON_SPRING },
     },
     {
         unitIndex: 6,
@@ -237,7 +238,7 @@ export default [
             },
         },
         cubes: LIZ_COUCH_KEY,
-        sky: { time: TIME_AFTERNOON, season: SEASON_AUTUMN },
+        sky: { time: TIME_AFTERNOON, season: SEASON_AUTUMN, cloud: SEASON_SPRING },
     },
     {
         unitIndex: 8,
@@ -277,7 +278,7 @@ export default [
             },
         },
         cubes: LIZ_COUCH_SEAT_KEY,
-        sky: { time: TIME_AFTERNOON, season: SEASON_AUTUMN },
+        sky: { time: TIME_AFTERNOON, season: SEASON_AUTUMN, cloud: SEASON_SPRING },
     },
     {
         unitIndex: 9,
@@ -317,7 +318,7 @@ export default [
             },
         },
         cubes: LIZ_COUCH_SEAT_KEY,
-        sky: { time: TIME_AFTERNOON, season: SEASON_AUTUMN },
+        sky: { time: TIME_AFTERNOON, season: SEASON_AUTUMN, cloud: SEASON_SPRING },
     },
     {
         unitIndex: 10,
@@ -353,7 +354,7 @@ export default [
             },
         },
         cubes: LIZ_COUCH_EVENING_KEY,
-        sky: { time: TIME_EVENING, season: SEASON_AUTUMN },
+        sky: { time: TIME_EVENING, season: SEASON_AUTUMN, cloud: SEASON_SPRING },
     },
     {
         unitIndex: 11,
@@ -394,7 +395,7 @@ export default [
             },
         },
         cubes: LIZ_COUCH_DARK_KEY,
-        sky: { time: TIME_NIGHT, season: SEASON_AUTUMN },
+        sky: { time: TIME_NIGHT, season: SEASON_AUTUMN, cloud: SEASON_SPRING },
     },
     {
         unitIndex: 12,

@@ -23,9 +23,10 @@ import {
     VAN_NUYS_QUAD_KEY,
 } from '../../../../src/constants/scene/scenes'
 import {
+    SEASON_AUTUMN,
     SEASON_FUTURE,
     SEASON_MAGIC,
-    SEASON_AUTUMN,
+    SEASON_WINTER,
     TIME_AFTERNOON,
     TIME_EVENING,
     TIME_MORNING,
@@ -157,7 +158,7 @@ export default [
             },
         },
         cubes: BEDROOM_DIM_KEY,
-        sky: { time: TIME_EVENING, season: SEASON_AUTUMN },
+        sky: { time: TIME_EVENING, season: SEASON_AUTUMN, cloud: SEASON_WINTER },
     },
     {
         unitIndex: 3,
@@ -184,7 +185,7 @@ export default [
             },
         },
         cubes: CAPTAIN_BED_KEY,
-        sky: { time: TIME_EVENING, season: SEASON_AUTUMN },
+        sky: { time: TIME_EVENING, season: SEASON_AUTUMN, cloud: SEASON_WINTER },
     },
     {
         unitIndex: 6,
@@ -223,7 +224,7 @@ export default [
             },
         },
         cubes: BEDROOM_KEY,
-        sky: { time: TIME_MORNING, season: SEASON_AUTUMN },
+        sky: { time: TIME_MORNING, season: SEASON_AUTUMN, cloud: SEASON_WINTER },
     },
     {
         unitIndex: 9,
@@ -258,7 +259,7 @@ export default [
             },
         },
         cubes: BEDROOM_DARK_KEY,
-        sky: { time: TIME_NIGHT, season: SEASON_AUTUMN },
+        sky: { time: TIME_NIGHT, season: SEASON_AUTUMN, cloud: SEASON_WINTER },
     },
     {
         unitIndex: 10,
@@ -368,7 +369,7 @@ export default [
             },
         },
         cubes: BEDROOM_STOOL_KEY,
-        sky: { time: TIME_MORNING, season: SEASON_AUTUMN },
+        sky: { time: TIME_MORNING, season: SEASON_AUTUMN, cloud: SEASON_WINTER },
     },
     {
         unitIndex: 14,
@@ -406,7 +407,7 @@ export default [
             },
         },
         cubes: VAN_NUYS_LOCKERS_KEY,
-        sky: { time: TIME_NOON, season: SEASON_AUTUMN },
+        sky: { time: TIME_NOON, season: SEASON_AUTUMN, cloud: SEASON_WINTER },
     },
     {
         unitIndex: 17,
@@ -452,7 +453,7 @@ export default [
             },
         },
         cubes: VAN_NUYS_QUAD_KEY,
-        sky: { time: TIME_NOON, season: SEASON_AUTUMN },
+        sky: { time: TIME_NOON, season: SEASON_AUTUMN, cloud: SEASON_WINTER },
     },
     {
         unitIndex: 18,
@@ -489,6 +490,6 @@ export default [
             },
         },
         cubes: VAN_NUYS_HALLWAY_KEY,
-        sky: { time: TIME_AFTERNOON, season: SEASON_AUTUMN },
+        sky: { time: TIME_AFTERNOON, season: SEASON_AUTUMN, cloud: SEASON_WINTER },
     },
 ]

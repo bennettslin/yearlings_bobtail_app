@@ -20,9 +20,10 @@ import {
     TAIWAN_STAIRS_KEY,
 } from '../../../../src/constants/scene/scenes'
 import {
-    SEASON_SUMMER,
+    SEASON_AUTUMN,
     SEASON_OCEAN_SIDE,
     SEASON_OCEAN_TOP,
+    SEASON_SUMMER,
     TIME_NIGHT_TAIWAN,
     TIME_TWILIGHT_TAIWAN,
 } from '../../../../src/constants/scene/sky'
@@ -159,7 +160,7 @@ export default [
             },
         },
         cubes: TAIWAN_ROOM_KEY,
-        sky: { time: TIME_NIGHT_TAIWAN, season: SEASON_SUMMER },
+        sky: { time: TIME_NIGHT_TAIWAN, season: SEASON_SUMMER, cloud: SEASON_AUTUMN },
     },
     {
         unitIndex: 4,
@@ -191,7 +192,7 @@ export default [
             },
         },
         cubes: TAIWAN_STAIRS_KEY,
-        sky: { time: TIME_NIGHT_TAIWAN, season: SEASON_SUMMER },
+        sky: { time: TIME_NIGHT_TAIWAN, season: SEASON_SUMMER, cloud: SEASON_AUTUMN },
     },
     {
         unitIndex: 6,
@@ -225,7 +226,7 @@ export default [
             },
         },
         cubes: TAIWAN_GATE_KEY,
-        sky: { time: TIME_NIGHT_TAIWAN, season: SEASON_SUMMER },
+        sky: { time: TIME_NIGHT_TAIWAN, season: SEASON_SUMMER, cloud: SEASON_AUTUMN },
     },
     {
         unitIndex: 9,
@@ -250,7 +251,7 @@ export default [
             },
         },
         cubes: RICKSHAW_KEY,
-        sky: { time: TIME_TWILIGHT_TAIWAN, season: SEASON_SUMMER },
+        sky: { time: TIME_TWILIGHT_TAIWAN, season: SEASON_SUMMER, cloud: SEASON_AUTUMN },
     },
     {
         unitIndex: 11,
@@ -278,7 +279,7 @@ export default [
             },
         },
         cubes: SHORE_KEY,
-        sky: { time: TIME_TWILIGHT_TAIWAN, season: SEASON_SUMMER },
+        sky: { time: TIME_TWILIGHT_TAIWAN, season: SEASON_SUMMER, cloud: SEASON_AUTUMN },
     },
     {
         unitIndex: 14,

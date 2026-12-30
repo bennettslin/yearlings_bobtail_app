@@ -17,6 +17,7 @@ import {
     COURTYARD_KEY,
 } from '../../../../src/constants/scene/scenes'
 import {
+    SEASON_AUTUMN,
     SEASON_SPRING,
     SEASON_THOUGHT,
     TIME_EVENING,
@@ -134,7 +135,7 @@ export default [
             },
         },
         cubes: COURTYARD_KEY,
-        sky: { time: TIME_EVENING, season: SEASON_SPRING },
+        sky: { time: TIME_EVENING, season: SEASON_SPRING, cloud: SEASON_AUTUMN },
     },
     {
         unitIndex: 3,
@@ -244,7 +245,7 @@ export default [
             },
         },
         cubes: BERKELEY_BANCROFT_KEY,
-        sky: { time: TIME_MORNING, season: SEASON_SPRING },
+        sky: { time: TIME_MORNING, season: SEASON_SPRING, cloud: SEASON_AUTUMN },
     },
     {
         unitIndex: 8,
@@ -277,6 +278,6 @@ export default [
             },
         },
         cubes: BERKELEY_CAMPANILE_KEY,
-        sky: { time: TIME_MORNING, season: SEASON_SPRING },
+        sky: { time: TIME_MORNING, season: SEASON_SPRING, cloud: SEASON_AUTUMN },
     },
 ]

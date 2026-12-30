@@ -17,6 +17,7 @@ import {
 import {
     SEASON_AUTUMN,
     SEASON_THOUGHT,
+    SEASON_WINTER,
     TIME_DAWN,
     TIME_NIGHT,
     TIME_TWILIGHT,
@@ -111,7 +112,7 @@ export default [
             },
         },
         cubes: OAKLAND_HOUSES_KEY,
-        sky: { time: TIME_NIGHT, season: SEASON_AUTUMN },
+        sky: { time: TIME_NIGHT, season: SEASON_AUTUMN, cloud: SEASON_WINTER },
     },
     {
         unitIndex: 3,
@@ -181,7 +182,7 @@ export default [
             },
         },
         cubes: OAKLAND_RESIDENTIAL_KEY,
-        sky: { time: TIME_NIGHT, season: SEASON_AUTUMN },
+        sky: { time: TIME_NIGHT, season: SEASON_AUTUMN, cloud: SEASON_WINTER },
     },
     {
         unitIndex: 7,
@@ -214,7 +215,7 @@ export default [
             },
         },
         cubes: OAKLAND_COMMERCIAL_KEY,
-        sky: { time: TIME_TWILIGHT, season: SEASON_AUTUMN },
+        sky: { time: TIME_TWILIGHT, season: SEASON_AUTUMN, cloud: SEASON_WINTER },
     },
     {
         unitIndex: 10,
@@ -261,6 +262,6 @@ export default [
             },
         },
         cubes: OAKLAND_PUBLIC_KEY,
-        sky: { time: TIME_DAWN, season: SEASON_AUTUMN },
+        sky: { time: TIME_DAWN, season: SEASON_AUTUMN, cloud: SEASON_WINTER },
     },
 ]

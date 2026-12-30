@@ -26,10 +26,10 @@ import {
     TIME_EVENING,
     TIME_NOON,
     TIME_NIGHT,
-    SEASON_SUMMER,
     SEASON_AUTUMN,
     SEASON_WINTER,
     SEASON_LOVE,
+    SEASON_SUMMER,
 } from '../../../../src/constants/scene/sky'
 import {
     BENNETT,
@@ -192,7 +192,7 @@ export default [
             },
         },
         cubes: DISHROOM_KEY,
-        sky: { time: TIME_NOON, season: SEASON_SUMMER },
+        sky: { time: TIME_NOON, season: SEASON_SUMMER, cloud: SEASON_AUTUMN },
     },
     {
         unitIndex: 4,
@@ -232,7 +232,7 @@ export default [
             },
         },
         cubes: DISHROOM_KEY,
-        sky: { time: TIME_NOON, season: SEASON_SUMMER },
+        sky: { time: TIME_NOON, season: SEASON_SUMMER, cloud: SEASON_AUTUMN },
     },
     {
         unitIndex: 6,
@@ -265,7 +265,7 @@ export default [
             },
         },
         cubes: LIZ_GATE_KEY,
-        sky: { time: TIME_EVENING, season: SEASON_SUMMER },
+        sky: { time: TIME_EVENING, season: SEASON_SUMMER, cloud: SEASON_AUTUMN },
     },
     {
         unitIndex: 7,
@@ -302,7 +302,7 @@ export default [
                 [PUBLIC_NEAR__LIZ_GATE]: true,
             },
         },
-        sky: { time: TIME_EVENING, season: SEASON_SUMMER },
+        sky: { time: TIME_EVENING, season: SEASON_SUMMER, cloud: SEASON_AUTUMN },
     },
     {
         unitIndex: 8,
@@ -339,7 +339,7 @@ export default [
             },
         },
         cubes: BENNETT_GATE_KEY,
-        sky: { time: TIME_NIGHT, season: SEASON_AUTUMN },
+        sky: { time: TIME_NIGHT, season: SEASON_AUTUMN, cloud: SEASON_WINTER },
     },
     {
         unitIndex: 10,
@@ -376,7 +376,7 @@ export default [
             },
         },
         cubes: BENNETT_GATE_KEY,
-        sky: { time: TIME_NIGHT, season: SEASON_AUTUMN },
+        sky: { time: TIME_NIGHT, season: SEASON_AUTUMN, cloud: SEASON_WINTER },
     },
     {
         unitIndex: 11,
@@ -411,7 +411,7 @@ export default [
             },
         },
         cubes: BENNETT_BED_DARK_KEY,
-        sky: { time: TIME_NIGHT, season: SEASON_AUTUMN },
+        sky: { time: TIME_NIGHT, season: SEASON_AUTUMN, cloud: SEASON_WINTER },
     },
     {
         unitIndex: 12,
@@ -451,7 +451,7 @@ export default [
             },
         },
         cubes: BENNETT_BED_KEY,
-        sky: { time: TIME_NIGHT, season: SEASON_AUTUMN },
+        sky: { time: TIME_NIGHT, season: SEASON_AUTUMN, cloud: SEASON_WINTER },
     },
     {
         unitIndex: 13,
@@ -491,7 +491,7 @@ export default [
             },
         },
         cubes: WAITING_ROOM_KEY,
-        sky: { time: TIME_NIGHT, season: SEASON_WINTER },
+        sky: { time: TIME_NIGHT, season: SEASON_AUTUMN, cloud: SEASON_WINTER },
     },
     {
         unitIndex: 15,
@@ -523,7 +523,7 @@ export default [
             },
         },
         cubes: WAITING_ROOM_KEY,
-        sky: { time: TIME_NIGHT, season: SEASON_WINTER },
+        sky: { time: TIME_NIGHT, season: SEASON_AUTUMN, cloud: SEASON_WINTER },
     },
     {
         unitIndex: 16,
@@ -557,7 +557,7 @@ export default [
             },
         },
         cubes: LIZ_BED_KEY,
-        sky: { time: TIME_NIGHT, season: SEASON_WINTER },
+        sky: { time: TIME_NIGHT, season: SEASON_AUTUMN, cloud: SEASON_WINTER },
     },
     {
         unitIndex: 17,
@@ -627,6 +627,6 @@ export default [
             },
         },
         cubes: LIZ_BED_DARK_KEY,
-        sky: { time: TIME_NIGHT, season: SEASON_WINTER },
+        sky: { time: TIME_NIGHT, season: SEASON_AUTUMN, cloud: SEASON_WINTER },
     },
 ]
