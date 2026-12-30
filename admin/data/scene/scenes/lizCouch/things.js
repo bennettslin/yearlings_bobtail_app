@@ -279,7 +279,7 @@ export const THINGS_LIZ_COUCH_PEAFOWL = {
         },
         [PEAHEN]: {
             yIndex: 4,
-            xPosition: 6,
+            xPosition: 6.2,
         },
     },
 }
