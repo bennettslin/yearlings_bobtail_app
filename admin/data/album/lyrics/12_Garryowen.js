@@ -871,7 +871,7 @@ export default {
                             anchor: `Alcoholics Anonymous`,
                             wiki: `Alcoholics_Anonymous`,
                         },
-                        `meeting that very evening. The paranoia lasted a week; I haven't drank since.`,
+                        `meeting the same evening. The paranoia lasted a week; I haven't drank since.`,
                     ],
                     dotKeys: {
                         [AFTERWORD]: true,

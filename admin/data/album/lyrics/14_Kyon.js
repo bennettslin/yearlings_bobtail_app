@@ -852,7 +852,7 @@ export default {
                             isItalic: true,
                             lyric: `kyon`,
                         },
-                        `" in Hindi. For this reason, my heart still breaks somewhat to hear it.`,
+                        `?" in Hindi. For this reason, my heart still breaks somewhat to hear it.`,
                     ],
                     dotKeys: {
                         [OBSERVATION]: true,
