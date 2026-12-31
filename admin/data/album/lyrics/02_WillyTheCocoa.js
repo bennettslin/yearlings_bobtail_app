@@ -17,7 +17,7 @@ import {
     FLASHBACK_TO_WORMHOLE_PREFIX,
     IS_UNIT_DOT,
 } from '../../../../src/constants/lyrics'
-import { REVISE } from '../../../containers/Annotations/constants/todos'
+import { REVIEW } from '../../../containers/Annotations/constants/todos'
 
 export default {
     title: 'Willy the Cocoa',
@@ -611,11 +611,10 @@ export default {
                         `You'd learn him good, when`,
                         {
                             anchor: `smarts he could've took`,
-                            todo: REVISE,
-                            note: `Separation into semicolons doesn't really work.`,
+                            todo: REVIEW,
                             cards: [
                                 {
-                                    description: `I grew up puzzling over why my brother was born with autism and I wasn't, when our circumstances weren't so different. It wasn't far-fetched to presume that mental capacity comes in a fixed supply; every mother's womb starts with just enough to dole out to each child; and somehow, I'd selfishly taken my brother's share.`,
+                                    description: `I grew up puzzling over why my brother was born with autism and I wasn't, when our circumstances weren't so different. It wasn't far-fetched to presume that: mental capacity comes in a fixed supply; every mother's womb starts with just enough to dole out to each child; and somehow, I'd selfishly taken my brother's share.`,
                                     dotKeys: {
                                         [BACKSTORY]: true,
                                         [OBSERVATION]: true,

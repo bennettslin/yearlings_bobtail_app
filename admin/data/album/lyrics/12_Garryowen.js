@@ -866,12 +866,12 @@ export default {
                             isItalic: true,
                             lyric: `Yearling's Bobtail`,
                         },
-                        `was rejected by every last indie label, I got so depressed that I went on a months-long bender. It reached a point where I needed a box of wine by my bedside to calm my nerves at night. But one day, upon skipping my morning beers, I sensed my bedroom walls conspiring to attack me. Utterly defeated, I attended my first`,
+                        `was rejected by all the indie labels, I got so depressed that I went on a months-long bender. It reached the point where I needed a box of wine by my bedside to calm my nerves at night. Then one day, upon skipping my morning beers, I sensed my bedroom walls conspiring to attack me. Utterly defeated, I attended my first`,
                         {
                             anchor: `Alcoholics Anonymous`,
                             wiki: `Alcoholics_Anonymous`,
                         },
-                        `meeting the same evening. The paranoia lasted a week; I haven't drank since.`,
+                        `meeting that same evening. The paranoia lasted a week; I haven't drank since.`,
                     ],
                     dotKeys: {
                         [AFTERWORD]: true,
