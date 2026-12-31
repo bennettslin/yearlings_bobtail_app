@@ -18,6 +18,7 @@ import {
     LIZ_BED_DARK_KEY,
 } from '../../../../src/constants/scene/scenes'
 import {
+    SEASON_INDOORS,
     SEASON_SUMMER,
     TIME_NIGHT,
 } from '../../../../src/constants/scene/sky'
@@ -105,7 +106,7 @@ export default [
             },
         },
         cubes: CLUB_SIDE_CROWD_KEY,
-        sky: { time: TIME_NIGHT, season: SEASON_SUMMER },
+        sky: { time: TIME_NIGHT, season: SEASON_INDOORS },
     },
     {
         unitIndex: 2,
@@ -148,7 +149,7 @@ export default [
             },
         },
         cubes: CLUB_SIDE_CROWD_DARK_KEY,
-        sky: { time: TIME_NIGHT, season: SEASON_SUMMER },
+        sky: { time: TIME_NIGHT, season: SEASON_INDOORS },
     },
     {
         unitIndex: 6,
@@ -185,7 +186,7 @@ export default [
             },
         },
         cubes: CLUB_SIDE_STAGE_KEY,
-        sky: { time: TIME_NIGHT, season: SEASON_SUMMER },
+        sky: { time: TIME_NIGHT, season: SEASON_INDOORS },
     },
     {
         unitIndex: 9,
@@ -277,7 +278,7 @@ export default [
             },
         },
         cubes: LIZ_BED_DARK_KEY,
-        sky: { time: TIME_NIGHT, season: SEASON_SUMMER },
+        sky: { time: TIME_NIGHT, season: SEASON_INDOORS },
     },
     {
         unitIndex: 13,
@@ -329,6 +330,6 @@ export default [
             },
         },
         cubes: LIZ_BED_DARK_EXTRA_KEY,
-        sky: { time: TIME_NIGHT, season: SEASON_SUMMER },
+        sky: { time: TIME_NIGHT, season: SEASON_INDOORS },
     },
 ]

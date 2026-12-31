@@ -25,6 +25,7 @@ import {
 import {
     SEASON_AUTUMN,
     SEASON_FUTURE,
+    SEASON_INDOORS,
     SEASON_MAGIC,
     SEASON_WINTER,
     TIME_AFTERNOON,
@@ -185,7 +186,7 @@ export default [
             },
         },
         cubes: CAPTAIN_BED_KEY,
-        sky: { time: TIME_EVENING, season: SEASON_AUTUMN, cloud: SEASON_WINTER },
+        sky: { time: TIME_EVENING, season: SEASON_INDOORS },
     },
     {
         unitIndex: 6,
@@ -490,6 +491,6 @@ export default [
             },
         },
         cubes: VAN_NUYS_HALLWAY_KEY,
-        sky: { time: TIME_AFTERNOON, season: SEASON_AUTUMN, cloud: SEASON_WINTER },
+        sky: { time: TIME_AFTERNOON, season: SEASON_INDOORS },
     },
 ]

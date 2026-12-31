@@ -63,11 +63,15 @@
 .Season__space.stage { background-color: hsl(12, 24%, 43%); }
 .Season__horizon.stage { background-color: hsl(36, 40%, 86%); }
 
+// Many
+.Season__space.indoors { background-color: hsl(12, 24%, 23%); }
+.Season__horizon.indoors { background-color: hsl(36, 24%, 36%); }
+
 // Didi, Uncanny
 .Season__space.past { background-color: hsl($HUE_PAST, 50%, 61%); }
 .Season__horizon.past { background-color: hsl($HUE_PRESENT, 50%, 71%); }
 
-// Uncanny
+// Saskia, Uncanny
 .Season__space.present { background-color: hsl($HUE_PRESENT, 65%, 70%); }
 .Season__horizon.present { background-color: hsl($HUE_FUTURE, 65%, 80%); }
 
@@ -85,7 +89,6 @@
 
 // Odin
 .Season__space.oceanTop { background-color: hsl($HUE_OCEAN, 65%, 35%); }
-
 .Season__space.oceanSide { background-color: hsl($HUE_OCEAN, 65%, 45%); }
 .Season__horizon.oceanSide { background-color: hsl($HUE_OCEAN, 65%, 25%); }
 

@@ -16,6 +16,7 @@ import {
 } from '../../../../src/constants/scene/scenes'
 import {
     SEASON_AUTUMN,
+    SEASON_INDOORS,
     SEASON_SUMMER,
     TIME_NIGHT,
 } from '../../../../src/constants/scene/sky'
@@ -198,7 +199,7 @@ export default [
             },
         },
         cubes: BASEMENT_COUCH_KEY,
-        sky: { time: TIME_NIGHT, season: SEASON_SUMMER, cloud: SEASON_AUTUMN },
+        sky: { time: TIME_NIGHT, season: SEASON_INDOORS },
     },
     {
         unitIndex: 10,
@@ -231,7 +232,7 @@ export default [
             },
         },
         cubes: CLUB_FRONT_KEY,
-        sky: { time: TIME_NIGHT, season: SEASON_SUMMER, cloud: SEASON_AUTUMN },
+        sky: { time: TIME_NIGHT, season: SEASON_INDOORS },
     },
     {
         unitIndex: 13,

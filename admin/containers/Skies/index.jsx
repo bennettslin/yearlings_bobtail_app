@@ -20,6 +20,7 @@ import {
     SEASON_PRESENT,
     SEASON_FUTURE,
 
+    SEASON_INDOORS,
     SEASON_LOVE,
     SEASON_MAGIC,
     SEASON_OCEAN_TOP,
@@ -65,6 +66,7 @@ const Skies = () => {
                 <Sky {...{ sceneSeason: SEASON_OCEAN_TOP }} />
                 <Sky {...{ sceneSeason: SEASON_OCEAN_SIDE }} />
                 <Sky {...{ sceneSeason: SEASON_STAGE }} />
+                <Sky {...{ sceneSeason: SEASON_INDOORS }} />
                 <Sky {...{ sceneSeason: SEASON_LOVE }} />
                 <Sky {...{ sceneSeason: SEASON_THOUGHT }} />
                 <Sky {...{ sceneSeason: SEASON_MAGIC }} />

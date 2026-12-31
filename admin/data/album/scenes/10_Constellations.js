@@ -21,6 +21,7 @@ import {
     WALGREENS_KEY,
 } from '../../../../src/constants/scene/scenes'
 import {
+    SEASON_INDOORS,
     SEASON_SPRING,
     SEASON_SUMMER,
     SEASON_THOUGHT,
@@ -193,7 +194,7 @@ export default [
             },
         },
         cubes: STEAM_TUNNEL_KEY,
-        sky: { time: TIME_NIGHT, season: SEASON_SUMMER, cloud: SEASON_SPRING },
+        sky: { time: TIME_NIGHT, season: SEASON_INDOORS },
     },
     {
         unitIndex: 9,
@@ -303,6 +304,6 @@ export default [
             },
         },
         cubes: ATTIC_KEY,
-        sky: { time: TIME_TWILIGHT, season: SEASON_SUMMER, cloud: SEASON_SPRING },
+        sky: { time: TIME_TWILIGHT, season: SEASON_INDOORS },
     },
 ]

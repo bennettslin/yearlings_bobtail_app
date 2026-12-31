@@ -20,6 +20,7 @@ import {
 } from '../../../../src/constants/scene/scenes'
 import {
     SEASON_AUTUMN,
+    SEASON_INDOORS,
     SEASON_SPRING,
     SEASON_SUMMER,
     SEASON_WINTER,
@@ -316,7 +317,7 @@ export default [
             },
         },
         cubes: CLUB_FRONT_KEY,
-        sky: { time: TIME_NIGHT, season: SEASON_SPRING, cloud: SEASON_SUMMER },
+        sky: { time: TIME_NIGHT, season: SEASON_INDOORS },
     },
     {
         unitIndex: 6,

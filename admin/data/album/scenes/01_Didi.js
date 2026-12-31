@@ -17,6 +17,7 @@ import {
     NOHO_SCHOOL_KEY,
 } from '../../../../src/constants/scene/scenes'
 import {
+    SEASON_INDOORS,
     SEASON_PAST,
     SEASON_SPRING,
     TIME_AFTERNOON,
@@ -200,7 +201,7 @@ export default [
             },
         },
         cubes: BATHROOM_KEY,
-        sky: { time: TIME_AFTERNOON, season: SEASON_SPRING },
+        sky: { time: TIME_AFTERNOON, season: SEASON_INDOORS },
     },
     {
         unitIndex: 12,
@@ -237,7 +238,7 @@ export default [
             },
         },
         cubes: BATHROOM_KEY,
-        sky: { time: TIME_AFTERNOON, season: SEASON_SPRING },
+        sky: { time: TIME_AFTERNOON, season: SEASON_INDOORS },
     },
     {
         unitIndex: 14,

@@ -17,6 +17,7 @@ import {
     BERKELEY_CAMPANILE_KEY,
 } from '../../../../src/constants/scene/scenes'
 import {
+    SEASON_INDOORS,
     SEASON_LOVE,
     SEASON_WINTER,
     TIME_AFTERNOON,
@@ -170,7 +171,7 @@ export default [
             },
         },
         cubes: CLUB_FAR_DARK_KEY,
-        sky: { time: TIME_NIGHT, season: SEASON_WINTER },
+        sky: { time: TIME_NIGHT, season: SEASON_INDOORS },
     },
     {
         unitIndex: 7,

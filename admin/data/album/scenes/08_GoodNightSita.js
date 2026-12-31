@@ -17,6 +17,7 @@ import {
 } from '../../../../src/constants/scene/scenes'
 import {
     SEASON_AUTUMN,
+    SEASON_INDOORS,
     SEASON_SUMMER,
     TIME_AFTERNOON,
     TIME_EVENING,
@@ -142,7 +143,7 @@ export default [
             },
         },
         cubes: MUSEUM_KEY,
-        sky: { time: TIME_AFTERNOON, season: SEASON_SUMMER, cloud: SEASON_AUTUMN },
+        sky: { time: TIME_AFTERNOON, season: SEASON_INDOORS },
     },
     {
         unitIndex: 7,
@@ -189,7 +190,7 @@ export default [
             },
         },
         cubes: BACKSTAGE_KEY,
-        sky: { time: TIME_EVENING, season: SEASON_SUMMER, cloud: SEASON_AUTUMN },
+        sky: { time: TIME_EVENING, season: SEASON_INDOORS },
     },
     {
         unitIndex: 11,
