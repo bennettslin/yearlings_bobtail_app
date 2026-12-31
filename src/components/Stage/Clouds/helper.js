@@ -5,13 +5,12 @@ import {
     SEASON_PRESENT,
     SEASON_SPRING,
     SEASON_SUMMER,
-    SEASON_THOUGHT,
     SEASON_WINTER,
 } from '../../../constants/scene/sky'
 
 export const getIsShownCloud = ({
     season,
-    sceneSeason,
+    cloudSeason,
     isRaining,
 }) => (
     isRaining ? (
@@ -19,26 +18,22 @@ export const getIsShownCloud = ({
         season === SEASON_WINTER && isRaining
     ) : (
         season === SEASON_SPRING && (
-            sceneSeason === SEASON_SPRING ||
-            sceneSeason === SEASON_PAST
+            cloudSeason === SEASON_SPRING ||
+            cloudSeason === SEASON_PAST
         )
     ) || (
         season === SEASON_SUMMER && (
-            sceneSeason === SEASON_SUMMER ||
-            sceneSeason === SEASON_PRESENT
+            cloudSeason === SEASON_SUMMER ||
+            cloudSeason === SEASON_PRESENT
         )
     ) || (
         season === SEASON_AUTUMN && (
-            sceneSeason === SEASON_AUTUMN ||
-            sceneSeason === SEASON_FUTURE
+            cloudSeason === SEASON_AUTUMN ||
+            cloudSeason === SEASON_FUTURE
         )
     ) || (
         season === SEASON_WINTER && (
-            sceneSeason === SEASON_WINTER
-        )
-    ) || (
-        season === SEASON_THOUGHT && (
-            sceneSeason === SEASON_THOUGHT
+            cloudSeason === SEASON_WINTER
         )
     )
 )

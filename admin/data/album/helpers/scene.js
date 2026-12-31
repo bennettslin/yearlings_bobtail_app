@@ -96,6 +96,7 @@ export const addScenes = (songIndex, song) => {
         sceneLayersList = [],
         sceneSkyTimes = [],
         sceneSkySeasons = [],
+        sceneCloudSeasons = [],
         sceneSkyRains = []
 
     scenes.forEach(scene => {
@@ -105,6 +106,7 @@ export const addScenes = (songIndex, song) => {
             getTimeForSeason(scene.sky.season, scene.sky.time) || TIME_STAGE,
         )
         sceneSkySeasons.push(scene.sky.season)
+        sceneCloudSeasons.push(scene.sky.cloud || null)
         sceneSkyRains.push(scene.sky.rain || false)
     })
 
@@ -112,6 +114,7 @@ export const addScenes = (songIndex, song) => {
     song.sceneLayersList = sceneLayersList
     song.sceneSkyTimes = sceneSkyTimes
     song.sceneSkySeasons = sceneSkySeasons
+    song.sceneCloudSeasons = sceneCloudSeasons
     song.sceneSkyRains = sceneSkyRains
 }
 

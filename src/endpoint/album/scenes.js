@@ -63,6 +63,11 @@ export const getSeasonForScene = (songIndex, sceneIndex) => {
         SEASON_STAGE
 }
 
+export const getCloudSeasonForScene = (songIndex, sceneIndex) => {
+    const { sceneCloudSeasons } = getSong(songIndex)
+    return sceneCloudSeasons[sceneIndex]
+}
+
 export const getIsRainingForScene = (songIndex, sceneIndex) => {
     const { sceneSkyRains } = getSong(songIndex)
     return sceneIndex >= 0 ?

@@ -3,6 +3,7 @@ import {
     getCubesKeyForScene,
     getSkyTimeForScene,
     getSeasonForScene,
+    getCloudSeasonForScene,
     getIsRainingForScene,
 } from '../../endpoint/album/scenes'
 import {
@@ -54,6 +55,20 @@ export const mapSceneSkySeason = createSelector(
         sceneSongIndex,
         sceneSceneIndex,
     ) => getSeasonForScene(sceneSongIndex, sceneSceneIndex),
+)
+
+export const mapSceneCloudSeason = createSelector(
+    mapSceneSongIndex,
+    mapSceneSceneIndex,
+    (
+        sceneSongIndex,
+        sceneSceneIndex,
+    ) => (
+        getCloudSeasonForScene(sceneSongIndex, sceneSceneIndex) ||
+
+        // If no cloud season, then use default season.
+        getSeasonForScene(sceneSongIndex, sceneSceneIndex)
+    ),
 )
 
 export const mapIsRaining = createSelector(

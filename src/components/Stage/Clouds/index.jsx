@@ -4,7 +4,7 @@ import { useSelector } from 'react-redux'
 import cx from 'classnames'
 import {
     mapIsRaining,
-    mapSceneSkySeason,
+    mapSceneCloudSeason,
     mapSceneSkyTime,
 } from '../../../redux/scene/selector'
 import cloudSpring from '../../../assets/svgs/theatre/cloudSpring'
@@ -22,7 +22,14 @@ import './style'
 
 const Clouds = () => {
     const
-        sceneSeason = useSelector(mapSceneSkySeason),
+        /**
+         * Some songs have cloud seasons that are different from the default
+         * season. This was an unfortunate but needed workaround, because some
+         * foliage and mountain colors change in autumn and winter, and having
+         * decided on those default seasons long ago, I wasn't at liberty to
+         * change them.
+         */
+        cloudSeason = useSelector(mapSceneCloudSeason),
         sceneSkyTime = useSelector(mapSceneSkyTime),
         isRaining = useSelector(mapIsRaining)
 
@@ -41,7 +48,7 @@ const Clouds = () => {
                     season: SEASON_SPRING,
                     isShown: getIsShownCloud({
                         season: SEASON_SPRING,
-                        sceneSeason,
+                        cloudSeason,
                         isRaining,
                     }),
                 }}>
@@ -52,7 +59,7 @@ const Clouds = () => {
                     season: SEASON_SUMMER,
                     isShown: getIsShownCloud({
                         season: SEASON_SUMMER,
-                        sceneSeason,
+                        cloudSeason,
                         isRaining,
                     }),
                 }}>
@@ -63,7 +70,7 @@ const Clouds = () => {
                     season: SEASON_AUTUMN,
                     isShown: getIsShownCloud({
                         season: SEASON_AUTUMN,
-                        sceneSeason,
+                        cloudSeason,
                         isRaining,
                     }),
                 }}>
@@ -74,7 +81,7 @@ const Clouds = () => {
                     season: SEASON_WINTER,
                     isShown: getIsShownCloud({
                         season: SEASON_WINTER,
-                        sceneSeason,
+                        cloudSeason,
                         isRaining,
                     }),
                 }}>
