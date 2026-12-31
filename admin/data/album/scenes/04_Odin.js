@@ -21,8 +21,7 @@ import {
 } from '../../../../src/constants/scene/scenes'
 import {
     SEASON_AUTUMN,
-    SEASON_OCEAN_SIDE,
-    SEASON_OCEAN_TOP,
+    SEASON_OCEAN,
     SEASON_SUMMER,
     TIME_NIGHT_TAIWAN,
     TIME_TWILIGHT_TAIWAN,
@@ -303,7 +302,7 @@ export default [
             },
         },
         cubes: BUOY_KEY,
-        sky: { season: SEASON_OCEAN_TOP },
+        sky: { season: SEASON_OCEAN },
     },
     {
         unitIndex: 18,
@@ -329,7 +328,7 @@ export default [
             },
         },
         cubes: OCEAN_DEPTHS_KEY,
-        sky: { season: SEASON_OCEAN_SIDE },
+        sky: { season: SEASON_OCEAN },
     },
     {
         unitIndex: 20,
@@ -369,6 +368,6 @@ export default [
             },
         },
         cubes: OCEAN_FLOOR_KEY,
-        sky: { season: SEASON_OCEAN_SIDE },
+        sky: { season: SEASON_OCEAN },
     },
 ]

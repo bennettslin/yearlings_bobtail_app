@@ -22,7 +22,6 @@ export const SEASON_FUTURE = 'future'
 
 export const SEASON_LOVE = 'love'
 export const SEASON_MAGIC = 'magic'
-export const SEASON_OCEAN_TOP = 'oceanTop'
-export const SEASON_OCEAN_SIDE = 'oceanSide'
+export const SEASON_OCEAN = 'ocean'
 export const SEASON_THOUGHT = 'thought'
 export const SEASON_INDOORS = 'indoors'

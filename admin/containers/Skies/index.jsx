@@ -23,8 +23,7 @@ import {
     SEASON_INDOORS,
     SEASON_LOVE,
     SEASON_MAGIC,
-    SEASON_OCEAN_TOP,
-    SEASON_OCEAN_SIDE,
+    SEASON_OCEAN,
     SEASON_THOUGHT,
 } from '../../../src/constants/scene/sky'
 import './style'
@@ -63,10 +62,9 @@ const Skies = () => {
                 'SkyDay',
                 'fCC',
             )}>
-                <Sky {...{ sceneSeason: SEASON_OCEAN_TOP }} />
-                <Sky {...{ sceneSeason: SEASON_OCEAN_SIDE }} />
                 <Sky {...{ sceneSeason: SEASON_STAGE }} />
                 <Sky {...{ sceneSeason: SEASON_INDOORS }} />
+                <Sky {...{ sceneSeason: SEASON_OCEAN }} />
                 <Sky {...{ sceneSeason: SEASON_LOVE }} />
                 <Sky {...{ sceneSeason: SEASON_THOUGHT }} />
                 <Sky {...{ sceneSeason: SEASON_MAGIC }} />
