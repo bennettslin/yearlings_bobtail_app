@@ -273,7 +273,7 @@ export default [
             },
         },
         cubes: BENNETT_COUCH_KEYBOARD_KEY,
-        sky: { time: TIME_NOON, season: SEASON_SPRING, cloud: SEASON_SUMMER },
+        sky: { time: TIME_NOON, season: SEASON_SUMMER },
     },
     {
         unitIndex: 4,
@@ -365,7 +365,7 @@ export default [
             },
         },
         cubes: BASEMENT_KEY,
-        sky: { time: TIME_NOON, season: SEASON_SPRING, cloud: SEASON_SUMMER },
+        sky: { time: TIME_NOON, season: SEASON_SPRING },
     },
     {
         unitIndex: 8,
@@ -394,7 +394,7 @@ export default [
             },
         },
         cubes: CINEMA_KEY,
-        sky: { time: TIME_AFTERNOON, season: SEASON_SPRING, cloud: SEASON_SUMMER },
+        sky: { time: TIME_AFTERNOON, season: SEASON_SPRING },
     },
     {
         unitIndex: 10,
@@ -429,7 +429,7 @@ export default [
             },
         },
         cubes: CINEMA_KEY,
-        sky: { time: TIME_AFTERNOON, season: SEASON_SPRING, cloud: SEASON_SUMMER },
+        sky: { time: TIME_AFTERNOON, season: SEASON_SPRING },
     },
     {
         unitIndex: 12,
@@ -470,6 +470,6 @@ export default [
             },
         },
         cubes: CINEMA_STREET_KEY,
-        sky: { time: TIME_AFTERNOON, season: SEASON_SPRING, cloud: SEASON_SUMMER },
+        sky: { time: TIME_AFTERNOON, season: SEASON_SPRING },
     },
 ]
