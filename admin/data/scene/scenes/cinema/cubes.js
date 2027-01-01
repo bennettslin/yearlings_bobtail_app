@@ -1,8 +1,7 @@
 import { CINEMA_KEY } from '../../../../../src/constants/scene/scenes'
 
 import {
-    DEFAULT_CLEAR_COLOUR as D,
-    GROUND_CLEAR_COLOUR as G,
+    DARK_ROOM_COLOUR as Z,
     PAVEMENT_COLOUR as V,
     ROOF_COLOUR as C,
     VELVET_FLOOR_COLOUR as F,
@@ -15,28 +14,27 @@ export default {
     [CINEMA_KEY]: {
         ceiling: {
             hslaColours: [
-                [D],
+                [Z],
+                [C],
                 [C, C, X, X, X, X, X, X, X, X, C],
-                [C, C, X, C, C, C, C, C, C, X, C],
                 [X, X, X, C, C, C, C, C, C, X],
                 [C],
-
             ],
             zIndices: [
+                [0],
                 [k],
                 [f, f, 1, 1, e, e, e, e, 1, 1, f],
-                [f, f, 1, f, f, f, f, f, f, 1, f],
                 [1, 1, 1, f, f, f, f, f, f, 1],
                 [f],
             ],
         },
         floor: {
             hslaColours: [
-                [G],
+                [X],
+                [Z],
                 [F],
                 [F],
-                [F],
-                [V],
+                [V, V, V, F, F, F, F, F, F, V],
             ],
             zIndices: [
                 [0],

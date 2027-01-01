@@ -37,7 +37,7 @@ export default {
     },
     [DOOR]: {
         [CINEMA_DOORS]: {
-            yIndex: 2,
+            yIndex: 3,
         },
     },
 }

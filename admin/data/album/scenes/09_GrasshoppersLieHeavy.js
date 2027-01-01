@@ -412,7 +412,7 @@ export default [
             },
         },
         cubes: BENNETT_BED_DARK_KEY,
-        sky: { time: TIME_NIGHT, season: SEASON_AUTUMN, cloud: SEASON_WINTER },
+        sky: { time: TIME_NIGHT, season: SEASON_INDOORS },
     },
     {
         unitIndex: 12,
@@ -452,7 +452,7 @@ export default [
             },
         },
         cubes: BENNETT_BED_KEY,
-        sky: { time: TIME_NIGHT, season: SEASON_AUTUMN, cloud: SEASON_WINTER },
+        sky: { time: TIME_NIGHT, season: SEASON_INDOORS },
     },
     {
         unitIndex: 13,

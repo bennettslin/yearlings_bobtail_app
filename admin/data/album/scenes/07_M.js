@@ -394,7 +394,7 @@ export default [
             },
         },
         cubes: CINEMA_KEY,
-        sky: { time: TIME_AFTERNOON, season: SEASON_SPRING },
+        sky: { time: TIME_AFTERNOON, season: SEASON_INDOORS },
     },
     {
         unitIndex: 10,
@@ -429,7 +429,7 @@ export default [
             },
         },
         cubes: CINEMA_KEY,
-        sky: { time: TIME_AFTERNOON, season: SEASON_SPRING },
+        sky: { time: TIME_AFTERNOON, season: SEASON_INDOORS },
     },
     {
         unitIndex: 12,
